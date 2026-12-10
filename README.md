@@ -56,12 +56,20 @@ Firm names lose only case, accents, punctuation, and legal suffixes automaticall
 
 Experience variables use earlier calendar dates only. Two selections on the same day do not update each other. A firm with no earlier row is an archive newcomer, not necessarily a new practice. The archive starts in 2007.
 
+## Nested walk-forward update (December 2026)
+
+Run `python scripts/build_walk_forward.py` to reproduce the supplied M0–M2 experiment.
+See [the comparison and pending feature experiment](reports/11_walk_forward_models.md).
+Results are in `data/processed/walk_forward/`. All three tuned models beat equal chance
+in both test windows; their recent advantage over the shrunk-rate baseline is unresolved.
+The legacy pipeline, stored predictions, and dashboard retain their original specifications.
+
 ## Models
 
 | Model | Role |
 | --- | --- |
 | Equal probability, prior wins, grade wins, shrunk win rate | Baselines |
-| Conditional logit | Primary interpretable model. Probabilities sum to one inside each choice set. |
+| Conditional logit | Legacy interpretable model. Probabilities sum to one inside each choice set. |
 | Penalized firm effects | Partial pooling. A residual after experience covariates, not a quality score. |
 | Choice-set-normalized gradient boosting | Nonlinear check. Importance is not causal. |
 | Plackett-Luce rating | Historical selection strength when firms meet. Walk-forward ratings use only earlier years. |

@@ -1,0 +1,29 @@
+{
+  "input_sha256": "1d793583383ca71452dc3a15fb7572b1a79c2e8d95c6b9501c960735537d713a",
+  "rows": 794,
+  "rankings": 273,
+  "seed": 20261020,
+  "bootstrap_draws": 2000,
+  "outer_start": 2014,
+  "inner_years": 4,
+  "lambdas": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "half_lives": [
+    2.0,
+    5.0,
+    10.0
+  ],
+  "firm_lambdas": [
+    1.0,
+    3.0,
+    10.0,
+    30.0
+  ]
+}
