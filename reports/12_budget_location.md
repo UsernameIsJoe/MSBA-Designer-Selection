@@ -2,6 +2,8 @@
 
 Completed 2026-12-10. The location feature improves the M0 point estimate in both test windows, with positive paired ranking-bootstrap intervals. Budget similarity alone does not show a resolved gain, and adding it to location is also unresolved. These are exploratory results from one archive.
 
+The same additions have also been tested on the full M2: see [Report 13](13_m2_budget_location.md).
+
 ## Sources and coverage
 
 - Five official MSBA schematic cost PDFs are saved in `data/raw/costs/`: current elementary (81 projects), middle (32), middle/high (7), high (51), and historical (98). Total: **269 project budgets**. The 98 historical budgets sum exactly to the historical PDF summary, **$4,788,737,077**. Current sheets state June 2026 information; the elementary sheet prints a publication date of August 7, 2026.

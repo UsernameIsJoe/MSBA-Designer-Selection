@@ -71,7 +71,11 @@ extracted, 171 of 273 rankings matched, and all rankings mapped to Census town p
 Nearby-win history improves M0 in both walk-forward windows; budget similarity remains
 unresolved and uses retrospective project sizes.
 
-Run `python scripts/build_budget_location.py` to rebuild the tests from the saved data.
+[M2 extensions](reports/13_m2_budget_location.md) retain M2’s full history features and firm
+effects. M2 + location reaches 0.892 loss on 2019–2026, versus M2’s 0.930; the paired recent
+gain interval includes zero. Run `python scripts/build_m2_budget_location.py` to reproduce.
+
+Run `python scripts/build_budget_location.py` to rebuild the M0-based tests from the saved data.
 PDF parsing additionally needs `python -m pip install -e ".[research]"`.
 
 ## Models
@@ -103,6 +107,7 @@ Project-level facts such as year or grade do not, by themselves, choose a winner
 - `reports/07_local_contrasts.md` — district incumbents, the 2025–2026 cost band, and the near-duplicate spelling recount.
 - `reports/08_arrowstreet.md` — Arrowstreet’s rank-1 results against the seats it held, and against firms with a similar number of lists.
 - `reports/09_price_calibration.md` — a within-list price from earlier rank-1 counts, its calibration, and a walk-forward exponent.
+- `reports/13_m2_budget_location.md` — budget and location additions to the full M2, with paired comparisons.
 - `reports/12_budget_location.md` — budget-size and nearby-win ablations, matching coverage, timing rules, and reproducible outputs.
 - `reports/10_weight_dial.md` — how far the history weights should be turned up from an equal chance.
 - `reports/MSBA_RESEARCH_SYNTHESIS.md` — findings from Phases 1 through 6, the later contrasts, and the price note, with what the files leave open.

@@ -83,3 +83,33 @@ def test_location_mapping_is_complete_and_matches_census_points():
     points = set(zip(gaz.INTPTLAT, gaz.INTPTLONG))
     assert len(loc) == loc.selection_id.nunique() == 273
     assert all((r.latitude, r.longitude) in points for r in loc.itertuples())
+
+
+def test_m2_design_preserves_all_history_covariates():
+    from msba_dsp.models.walk_forward import m1_design
+    from msba_dsp.research.budget_location import m2_design
+
+    frame = pd.DataFrame({
+        "prior_wins": [0, 3], "prior_finals": [1, 5], "prior_grade_wins": [0, 2],
+        "decay_wins_h5": [0., 1.5], "budget_0.25": [0., 0.8], "nearby_10": [0., 1.2],
+    })
+    np.testing.assert_array_equal(m2_design(frame, (5., None, None)), m1_design(frame, 5.))
+    both = m2_design(frame, (5., .25, 10.))
+    np.testing.assert_array_equal(both[:, :4], m1_design(frame, 5.))
+    np.testing.assert_array_equal(both[:, 4:], [[0., 0.], [.8, 1.2]])
+
+
+def test_m2_summary_pairs_against_m2_on_identical_rankings():
+    from msba_dsp.research.budget_location import summarize
+
+    losses = pd.DataFrame({
+        "year": [2019, 2020], "budget_available": [True, False],
+        "M2": [1., 1.2], "M2_budget": [.9, 1.1],
+        "M2_location": [.8, 1.0], "M2_budget_location": [.7, .9],
+    })
+    summary = summarize(losses, base="M2")
+    row = summary.loc[summary.coverage.eq("all") & summary.model.eq("M2_location")].iloc[0]
+    assert row.rankings == 2
+    assert row.gain_vs_M2 == pytest.approx(.2)
+    assert row.gain_lo == pytest.approx(.2)
+    assert row.gain_hi == pytest.approx(.2)

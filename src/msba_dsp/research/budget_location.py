@@ -73,13 +73,39 @@ def design(frame, params):
     return np.column_stack(cols)
 
 
-def evaluate(frame):
+def m2_design(frame, params):
+    half_life, sigma, tau = params
+    cols = [wf.m1_design(frame, half_life)]
+    if sigma is not None:
+        cols.append(frame[[f"budget_{sigma:g}"]].to_numpy(float))
+    if tau is not None:
+        cols.append(frame[[f"nearby_{tau:g}"]].to_numpy(float))
+    return np.column_stack(cols)
+
+
+def evaluate(frame, base="M0"):
     grids = {
         "M0": [((None, None), lam, None) for lam in wf.LAMBDAS],
         "budget": [((s, None), lam, None) for s, lam in itertools.product(SIGMAS, wf.LAMBDAS)],
         "location": [((None, t), lam, None) for t, lam in itertools.product(TAUS, wf.LAMBDAS)],
         "budget_location": [((s, t), lam, None) for s, t, lam in itertools.product(SIGMAS, TAUS, wf.LAMBDAS)],
     }
+    design_function = design
+    if base == "M2":
+        grids = {
+            name: [((h, sigma, tau), lam, firm_lam)
+                   for h, (sigma, tau), lam, firm_lam in itertools.product(
+                       wf.HALF_LIVES, scales, wf.LAMBDAS, wf.FIRM_LAMBDAS)]
+            for name, scales in {
+                "M2": [(None, None)],
+                "M2_budget": [(s, None) for s in SIGMAS],
+                "M2_location": [(None, t) for t in TAUS],
+                "M2_budget_location": list(itertools.product(SIGMAS, TAUS)),
+            }.items()
+        }
+        design_function = m2_design
+    elif base != "M0":
+        raise ValueError(f"Unknown base: {base}")
     rows, chosen = [], []
     # Cache inner fold losses: the same fold/grid is reused across outer years.
     cache = {}
@@ -98,19 +124,22 @@ def evaluate(frame):
                 for y in inner:
                     key = (y, params)
                     if key not in cache:
-                        losses, _ = wf.run_model(frame, frame.selection_year.lt(y), frame.selection_year.eq(y), design, *params)
+                        losses, _ = wf.run_model(frame, frame.selection_year.lt(y), frame.selection_year.eq(y), design_function, *params)
                         cache[key] = losses.sum()
                     total += cache[key]
                 scores.append(total)
             best = grid[int(np.argmin(scores))]
-            out[name], _ = wf.run_model(frame, train, test, design, *best)
-            chosen.append(dict(year=year, model=name, sigma=best[0][0], tau=best[0][1], ridge=best[1]))
+            out[name], _ = wf.run_model(frame, train, test, design_function, *best)
+            record = dict(year=year, model=name, sigma=best[0][-2], tau=best[0][-1], ridge=best[1])
+            if base == "M2":
+                record.update(half_life=best[0][0], firm_ridge=best[2])
+            chosen.append(record)
         rows.append(out)
         print(f"{year}: {len(out)} rankings scored", flush=True)
     return pd.concat(rows, ignore_index=True), pd.DataFrame(chosen)
 
 
-def summarize(losses):
+def summarize(losses, base="M0"):
     rows = []
     for start in (2014, 2019):
         for coverage in ("all", "matched_budget"):
@@ -120,12 +149,14 @@ def summarize(losses):
             if d.empty:
                 continue
             idx = np.random.default_rng(wf.SEED).integers(0, len(d), size=(wf.BOOT_DRAWS, len(d)))
-            for model in ("M0", "budget", "location", "budget_location"):
-                gain = (d.M0 - d[model]).to_numpy()
+            models = ("M0", "budget", "location", "budget_location") if base == "M0" else (
+                "M2", "M2_budget", "M2_location", "M2_budget_location")
+            for model in models:
+                gain = (d[base] - d[model]).to_numpy()
                 boots = gain[idx].mean(1)
                 lo, hi = np.quantile(boots, [0.025, 0.975])
                 rows.append(dict(window=f"{start}-{int(d.year.max())}", coverage=coverage, model=model,
-                                 rankings=len(d), log_loss=d[model].mean(), gain_vs_M0=gain.mean(), gain_lo=lo, gain_hi=hi))
+                                 rankings=len(d), log_loss=d[model].mean(), **{f"gain_vs_{base}": gain.mean()}, gain_lo=lo, gain_hi=hi))
     return pd.DataFrame(rows)
 
 
@@ -173,3 +204,52 @@ def build(root: Path):
     (out / "run_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
     print(summary.round(4).to_string(index=False))
     return f, summary
+
+
+def build_m2(root: Path):
+    frame = wf.load(root / "data/processed/model_frame.csv")
+    f = prepare(
+        frame,
+        pd.read_csv(root / "data/reference/selection_locations.csv"),
+        pd.read_csv(root / "data/reference/selection_budget_matches.csv"),
+        pd.read_csv(root / "data/processed/schematic_project_budgets.csv"),
+    )
+    f = wf.add_decayed_wins(f, wf.HALF_LIVES)
+    losses, chosen = evaluate(f, base="M2")
+    # The expanded runner must reproduce the original M2 on every ranking.
+    previous = pd.read_csv(root / "data/processed/walk_forward/walk_forward_losses.csv")
+    check = losses.merge(previous[["selection_id", "M2"]], on="selection_id",
+                         suffixes=("", "_original"), validate="one_to_one")
+    if len(check) != len(previous) or not np.allclose(check.M2, check.M2_original, rtol=0, atol=1e-10):
+        raise ValueError("M2 baseline does not reproduce the original experiment")
+    out = root / "data/processed/m2_budget_location"
+    out.mkdir(exist_ok=True)
+    losses.to_csv(out / "walk_forward_losses.csv", index=False)
+    chosen.to_csv(out / "chosen_hyperparameters.csv", index=False)
+    summary = summarize(losses, base="M2")
+    summary.to_csv(out / "summary.csv", index=False)
+    # Direct paired comparisons also show whether added budget improves location.
+    comparisons = []
+    for start in (2014, 2019):
+        d = losses.loc[losses.year.ge(start)]
+        idx = np.random.default_rng(wf.SEED).integers(0, len(d), size=(wf.BOOT_DRAWS, len(d)))
+        for candidate, baseline in (("M2_budget_location", "M2_location"),):
+            gain = (d[baseline] - d[candidate]).to_numpy()
+            lo, hi = np.quantile(gain[idx].mean(1), [0.025, 0.975])
+            comparisons.append(dict(start=start, rankings=len(d), model=candidate, baseline=baseline,
+                                    gain=gain.mean(), gain_lo=lo, gain_hi=hi))
+    pd.DataFrame(comparisons).to_csv(out / "incremental_budget.csv", index=False)
+    inputs = ["data/processed/model_frame.csv", "data/processed/schematic_project_budgets.csv",
+              "data/reference/selection_locations.csv", "data/reference/selection_budget_matches.csv",
+              "data/reference/cost_designer_aliases.csv"]
+    metadata = dict(base="M2", baseline_reproduced_per_ranking=True, seed=wf.SEED,
+                    bootstrap_draws=wf.BOOT_DRAWS, outer_start=wf.OUTER_START,
+                    inner_years=wf.INNER_YEARS, lambdas=wf.LAMBDAS,
+                    firm_lambdas=wf.FIRM_LAMBDAS, half_lives=wf.HALF_LIVES,
+                    sigmas=list(SIGMAS), taus_miles=list(TAUS),
+                    inputs={p: hashlib.sha256((root / p).read_bytes()).hexdigest() for p in inputs},
+                    python=platform.python_version(), numpy=np.__version__,
+                    pandas=pd.__version__, scipy=scipy.__version__)
+    (out / "run_metadata.json").write_text(json.dumps(metadata, indent=2) + "\n")
+    print(summary.round(4).to_string(index=False))
+    return losses, summary
