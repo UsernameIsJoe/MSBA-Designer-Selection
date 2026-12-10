@@ -1,0 +1,35 @@
+{
+  "seed": 20261020,
+  "bootstrap_draws": 2000,
+  "outer_start": 2014,
+  "inner_years": 4,
+  "lambdas": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "sigmas": [
+    0.25,
+    0.5
+  ],
+  "taus_miles": [
+    10.0,
+    25.0,
+    50.0
+  ],
+  "inputs": {
+    "data/processed/model_frame.csv": "1d793583383ca71452dc3a15fb7572b1a79c2e8d95c6b9501c960735537d713a",
+    "data/processed/schematic_project_budgets.csv": "f68e66e81c9f0c79d8bf26e7c2f5fbe28649d036fe52e3abf8f3f06f32094a41",
+    "data/reference/selection_locations.csv": "e3b76aea5dcd28bdeaf6230cbb7bdd23fdf214bba8a363a1cbbdb5fb54658452",
+    "data/reference/selection_budget_matches.csv": "15e099317a065bd15287bba620000992649e4b491e83405f702339cd4fb69fe1",
+    "data/reference/cost_designer_aliases.csv": "2fda8f189fd337da93460e503600fb7e0929c97c865b405714aa007ca2f46429"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}

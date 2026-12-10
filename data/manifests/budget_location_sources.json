@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Elementary_School.pdf",
+    "path": "data/raw/costs/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Elementary_School.pdf",
+    "sha256": "cf8687dcfed23455229a975de3e75a028d7c65bb4fe60985a2e1ed987b06cb17",
+    "bytes": 462749,
+    "retrieved": "2026-12-10"
+  },
+  {
+    "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Middle_Schools.pdf",
+    "path": "data/raw/costs/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Middle_Schools.pdf",
+    "sha256": "465c5a34c33d06a64e577a2420f726a147b9418e85f1af5d3b00e714cee19c5c",
+    "bytes": 281837,
+    "retrieved": "2026-12-10"
+  },
+  {
+    "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Middle-High_Schools.pdf",
+    "path": "data/raw/costs/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_Middle-High_Schools.pdf",
+    "sha256": "cae04b421c4faf49545a44147093540c1e27f565ca6b8869864174c7a837d04b",
+    "bytes": 178081,
+    "retrieved": "2026-12-10"
+  },
+  {
+    "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_High_School.pdf",
+    "path": "data/raw/costs/Estimated_Construction_Total_Project_Cost_Data_Schematic_Design_Current_High_School.pdf",
+    "sha256": "ebd6fc08eb4b8a837d0095af9af9591ce1162ab5ecaed1c41ddc605c7c042341",
+    "bytes": 333170,
+    "retrieved": "2026-12-10"
+  },
+  {
+    "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/Estimated-Construction-Total-Project-Cost-Data-at-Schematic-Design-Historical-Data-.pdf",
+    "path": "data/raw/costs/Estimated-Construction-Total-Project-Cost-Data-at-Schematic-Design-Historical-Data-.pdf",
+    "sha256": "595ef2bed6ae7d527bbc52b250cdece1c75176815af49304da9e8444f6af384c",
+    "bytes": 2034477,
+    "retrieved": "2026-12-10"
+  },
+  {
+    "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_cousubs_25.txt",
+    "path": "data/reference/2025_gaz_cousubs_25.txt",
+    "sha256": "e17827e458d146d0487ba0a0de21c64f434b375636301fd6104e2a01606324ae",
+    "bytes": 39388,
+    "retrieved": "2026-12-10"
+  }
+]

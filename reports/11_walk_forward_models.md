@@ -33,9 +33,9 @@ Lower loss is better. M0–M2 beat equal chance in both windows under these inte
 
 The three CSV files under `data/processed/walk_forward/` store per-ranking losses, chosen settings, and the summary including intervals against shrunk rate. `run_metadata.json` records the input hash and grids.
 
-## Pending feature experiment
+## Feature experiment status
 
-Budget similarity and nearby wins require the MSBA current/historical schematic cost PDFs and Massachusetts Census county-subdivision centroids, absent from this snapshot. No values have been inferred or filled in.
+Budget similarity and nearby wins are now complete: see [Report 12](12_budget_location.md) for downloaded sources, reviewed joins, coverage and results. Same-grade and spacing additions below remain a separate proposed experiment.
 
 Planned comparisons: M0 plus each of same-grade wins, similar-budget wins, nearby wins, and win-gap spacing, then all together, using the same nested protocol and paired gains against M0. Budget similarity uses Gaussian log-budget distance (sigma 0.25 or 0.5); nearby wins use exponential distance (10, 25, 50 miles); spacing uses the coefficient of variation of gaps with at least three earlier wins plus an availability flag. Match district/school/designer using reviewed aliases and report coverage before fitting.
 

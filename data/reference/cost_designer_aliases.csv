@@ -1,0 +1,9 @@
+designer,firm_id,matched_to,reason
+"Lamoureaux Pagano & Associates, Inc.",f_db80c70a7f,"Lamoureux Pagano Associates, Inc.",source spelling
+Mt Vernon Group Architects,f_a4ffc25c6a,"Mount Vernon Group Architects, Inc.",abbreviation
+KBA,f_4cc259c11b,"Knight, Bagge & Anderson, Inc.",initialism
+Jonathan Levi Architects LLD,f_87097bdfc4,"Jonathan Levi Architects, LLC",legal suffix typo
+Feltcher Thompson Architecture Engineering,f_769b4b98fb,"Fletcher Thompson Architecture Engineering, LLC",transposed letters
+Miller Dyer Spear,f_f3754461b4,"Miller Dyer Spears, Inc.",missing terminal s
+"JCJ Architecture, PC",f_37771e3305,"JCJ Architecture, P.C.",legal suffix punctuation
+LaVallee Brensinger Architects,f_09a27e457b,LaVallee Brensinger,architects suffix

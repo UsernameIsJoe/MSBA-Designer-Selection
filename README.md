@@ -22,8 +22,8 @@ Included snapshots:
 
 Not included, and therefore not used in a model:
 
-- Designer construction cost chart (PDF and Tableau).
-- Capital-planning project and cost portals.
+- Designer construction cost chart (PDF and Tableau); the separate schematic project budgets are now included for the retrospective budget/location study.
+- Other capital-planning project and cost portals. The five schematic cost PDFs used by the December study are saved under `data/raw/costs/`.
 - Firm websites, headquarters, or marketing claims. Present-day company profiles are stored in `data/reference/firm_company.csv` and are not covariates in the winner model.
 
 ## Run
@@ -64,6 +64,16 @@ Results are in `data/processed/walk_forward/`. All three tuned models beat equal
 in both test windows; their recent advantage over the shrunk-rate baseline is unresolved.
 The legacy pipeline, stored predictions, and dashboard retain their original specifications.
 
+## Budget and location tests (December 2026)
+
+[Budget/location results and coverage](reports/12_budget_location.md): 269 schematic budgets
+extracted, 171 of 273 rankings matched, and all rankings mapped to Census town points.
+Nearby-win history improves M0 in both walk-forward windows; budget similarity remains
+unresolved and uses retrospective project sizes.
+
+Run `python scripts/build_budget_location.py` to rebuild the tests from the saved data.
+PDF parsing additionally needs `python -m pip install -e ".[research]"`.
+
 ## Models
 
 | Model | Role |
@@ -93,6 +103,7 @@ Project-level facts such as year or grade do not, by themselves, choose a winner
 - `reports/07_local_contrasts.md` — district incumbents, the 2025–2026 cost band, and the near-duplicate spelling recount.
 - `reports/08_arrowstreet.md` — Arrowstreet’s rank-1 results against the seats it held, and against firms with a similar number of lists.
 - `reports/09_price_calibration.md` — a within-list price from earlier rank-1 counts, its calibration, and a walk-forward exponent.
+- `reports/12_budget_location.md` — budget-size and nearby-win ablations, matching coverage, timing rules, and reproducible outputs.
 - `reports/10_weight_dial.md` — how far the history weights should be turned up from an equal chance.
 - `reports/MSBA_RESEARCH_SYNTHESIS.md` — findings from Phases 1 through 6, the later contrasts, and the price note, with what the files leave open.
 
