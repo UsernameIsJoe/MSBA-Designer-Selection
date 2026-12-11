@@ -1,0 +1,34 @@
+{
+  "widths": [
+    4,
+    8
+  ],
+  "ridges": [
+    1.0,
+    10.0,
+    100.0
+  ],
+  "seeds": [
+    20261020,
+    20261021,
+    20261022
+  ],
+  "activation": "tanh",
+  "half_life": 5.0,
+  "tau_miles": 25.0,
+  "firm_ridge": 4.0,
+  "seed_aggregation": "mean probabilities",
+  "outer_start": 2014,
+  "inner_years": 4,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261020,
+  "inputs": {
+    "data/processed/model_frame.csv": "1d793583383ca71452dc3a15fb7572b1a79c2e8d95c6b9501c960735537d713a",
+    "data/processed/budget_location/feature_audit.csv": "f65be4f1371909d94e1cc150c7a7f758fe6b52293a62fa90ee623d3301aa750d",
+    "data/processed/m2_budget_location/walk_forward_losses.csv": "97377de778a7d36476bc5ab200e35f7674db264eebc5b220b5b35650bd7e4348"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}

@@ -78,6 +78,13 @@ gain interval includes zero. Run `python scripts/build_m2_budget_location.py` to
 Run `python scripts/build_budget_location.py` to rebuild the M0-based tests from the saved data.
 PDF parsing additionally needs `python -m pip install -e ".[research]"`.
 
+## Quick MLP test (December 2026)
+
+[Small MLP benchmark](reports/14_mlp_benchmark.md): a 4/8-unit listwise MLP with history,
+location and firm effects reaches 0.914 loss on 2019–2026, versus 0.892 for M2 + location
+and 0.904 for a linear control with identical fixed inputs. Paired differences are unresolved.
+Run `python scripts/build_mlp_benchmark.py` to reproduce.
+
 ## Models
 
 | Model | Role |
@@ -107,6 +114,7 @@ Project-level facts such as year or grade do not, by themselves, choose a winner
 - `reports/07_local_contrasts.md` — district incumbents, the 2025–2026 cost band, and the near-duplicate spelling recount.
 - `reports/08_arrowstreet.md` — Arrowstreet’s rank-1 results against the seats it held, and against firms with a similar number of lists.
 - `reports/09_price_calibration.md` — a within-list price from earlier rank-1 counts, its calibration, and a walk-forward exponent.
+- `reports/14_mlp_benchmark.md` — small MLP versus M2 + location and an input-matched linear control.
 - `reports/13_m2_budget_location.md` — budget and location additions to the full M2, with paired comparisons.
 - `reports/12_budget_location.md` — budget-size and nearby-win ablations, matching coverage, timing rules, and reproducible outputs.
 - `reports/10_weight_dial.md` — how far the history weights should be turned up from an equal chance.
