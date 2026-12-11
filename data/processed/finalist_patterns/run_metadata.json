@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-11",
+  "models": [
+    "baseline",
+    "district",
+    "recent_conversion",
+    "win_spacing",
+    "nearby_same_grade",
+    "finalist_timing",
+    "all_features"
+  ],
+  "feature_blocks": {
+    "district": [
+      "same_district_finals"
+    ],
+    "recent_conversion": [
+      "recent_conversion"
+    ],
+    "win_spacing": [
+      "win_gap_cv",
+      "has_win_spacing"
+    ],
+    "nearby_same_grade": [
+      "nearby_same_grade"
+    ],
+    "finalist_timing": [
+      "final_gap_cv",
+      "has_final_spacing",
+      "final_age_log",
+      "has_prior_final",
+      "final_cv_x_age",
+      "cluster_age_log",
+      "has_prior_cluster"
+    ]
+  },
+  "half_lives": [
+    2.0,
+    5.0,
+    10.0
+  ],
+  "taus": [
+    10.0,
+    25.0,
+    50.0
+  ],
+  "ridges": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "firm_ridges": [
+    1.0,
+    3.0,
+    10.0,
+    30.0
+  ],
+  "new_ridge_multiplier": 3.0,
+  "recent_years": 5.0,
+  "cluster_days": 183,
+  "cluster_min": 3,
+  "known_grades": [
+    "elementary",
+    "middle",
+    "high"
+  ],
+  "outer_start": 2014,
+  "inner_years": 4,
+  "bootstrap_draws": 2000,
+  "seed": 20261020,
+  "baseline_reproduced_per_ranking": true,
+  "inputs": {
+    "data/processed/model_frame.csv": "1d793583383ca71452dc3a15fb7572b1a79c2e8d95c6b9501c960735537d713a",
+    "data/reference/selection_locations.csv": "e3b76aea5dcd28bdeaf6230cbb7bdd23fdf214bba8a363a1cbbdb5fb54658452",
+    "data/processed/budget_location/feature_audit.csv": "f65be4f1371909d94e1cc150c7a7f758fe6b52293a62fa90ee623d3301aa750d",
+    "data/processed/m2_budget_location/walk_forward_losses.csv": "97377de778a7d36476bc5ab200e35f7674db264eebc5b220b5b35650bd7e4348"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}
