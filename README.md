@@ -28,6 +28,7 @@ is preserved; corrected inputs and predictions are in `data/processed/alias_sens
 | Two ridge penalties | Separate tuned strengths for the five numeric weights and the firm offsets | [M2 extensions](reports/13_m2_budget_location.md) |
 | Corrected firm identities | Eight documented spelling/suffix pairs pooled; histories rebuilt from source tables; joint teams and ambiguous pairs kept separate | [Identity sensitivity](reports/17_alias_sensitivity.md); adopted for identity consistency, with no resolved performance gain |
 | Within-list softmax | Convert scores to probabilities summing to one across the published finalists | [Choice-model implementation](src/msba_dsp/models/walk_forward.py) |
+| Project–firm fit provenance rules | New inputs require dated sources, reviewed project/firm joins and explicit missingness; no fit feature adopted yet | [Source audit](reports/20_project_fit_sources.md) |
 | Temporal validation and training-only scaling | Nested walk-forward; train before each test year, tune on earlier folds; no same-day history updates | [Validation and diagnostics](reports/16_model_diagnostics.md) |
 
 ### What we have tried
@@ -57,13 +58,14 @@ for its matched comparisons. No unresolved point gain alone promotes a model.
 | Three model levels: wins + location; full history without firm effects; full model | Corrected recent loss 0.894 / 0.890 / 0.889; correct favorites 47 / 49 / 53 | Full reference retained; no clearly superior simpler alternative | [18](reports/18_contribution_audit.md) |
 | Individual removal of each of the five numeric features | No removal has a clear adjusted loss advantage; remaining history features can substitute for one another | Retain current feature set pending stronger evidence | [18](reports/18_contribution_audit.md) |
 | Accuracy, Brier, calibration and annual-stability diagnostics | Historical edge over chance; average confidence broadly consistent with accuracy; small calibration cohorts | Ongoing evaluation protocol, not additional inputs | [16](reports/16_model_diagnostics.md) |
+| Project–firm fit source audit | Recurring MSBA status tables plus distributed district briefs/applications; 312/312 IDs recovered from one 2019 report; four-project brief check | Source inventory proceeds; no model feature or gain established | [20](reports/20_project_fit_sources.md) |
 | Close/confident/shared-error and score-contribution analysis | 43/46 recent errors shared across three model levels; 31 actual winners rank second | Guides the next data investigation; no new model promoted | [19](reports/19_error_audit.md) |
 
 Legacy gradient boosting and Plackett–Luce ratings remain documented under
 [Legacy pipeline models](#legacy-pipeline-models). They were not rerun as part of the
 December MLP and corrected-identity experiments.
 
-### Planned investigation: dated project–firm fit
+### Ongoing investigation: dated project–firm fit
 
 Next, assess whether contemporaneous project briefs and earlier project records can
 measure how each firm's experience matches the target project's requirements. Candidate
@@ -72,9 +74,11 @@ educational facilities. Every target requirement and prior experience claim need
 and a date establishing availability before selection. Later schematic scope and present-day
 portfolio descriptions do not, by themselves, establish what was known then.
 
-This is **planned, not collected or tested**. A small error/correct-control audit should first
-establish source coverage and a reproducible definition. Any promising feature must then be
-built across the evaluation sample and tested through the existing temporal protocol.
+The [source feasibility audit](reports/20_project_fit_sources.md) found a recurring MSBA
+project-status backbone and district-hosted briefs/applications. A reproducible probe recovered
+312 unique IDs from a 312-project 2019 report; a four-project brief check is documented.
+Historical coverage, dated joins and finalist-level evidence remain to be established.
+**No project–firm fit feature has been trained or adopted.**
 
 ### Keeping these tables current
 

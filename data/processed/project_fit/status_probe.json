@@ -1,0 +1,11 @@
+{
+  "source_url": "https://www.massschoolbuildings.org/wp-content/uploads/2019/11/Project-Overview-Report-December-2019-Final-Merged.pdf",
+  "report_date": "11/8/2019",
+  "board_meeting_date": "2019-12-11",
+  "retrieved_date": "2026-12-14",
+  "sha256": "610078f332b69eaea00f446a544376143db9f841277fd902aae70c168498ced8",
+  "bytes": 3833221,
+  "declared_projects": 312,
+  "extracted_unique_ids": 312,
+  "limitation": "ID extraction only; scope/designer fields and historical coverage not validated. Report date is not proof of public posting date."
+}
