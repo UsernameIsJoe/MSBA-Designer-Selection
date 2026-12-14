@@ -32,3 +32,12 @@ label any retrospective sensitivity. Outcome-aware error diagnostics are not tra
 For documentation-only changes, check relative links, table rendering/structure, and the
 reported facts against their supporting files. Do not launch long model runs merely to
 validate prose. Model/code changes still require appropriate numerical and temporal checks.
+
+## Agreed next capacity-proxy test
+
+Continue reports/22_capacity_proxy_test_plan.md: recent wins over the preceding three years
+interacting with historical staff-size bands, retaining main effects and comparing against
+both the corrected reference and a main-effects-only extension. Office scale and finalist
+patterns are intended proxies for hard-to-access capacity/activity. First expand dated
+application staffing coverage and resolve office-versus-firm scope. Never substitute current
+headcount for historical staffing or claim a fitted result from the four-applicant, one-project pilot.

@@ -58,6 +58,7 @@ for its matched comparisons. No unresolved point gain alone promotes a model.
 | Three model levels: wins + location; full history without firm effects; full model | Corrected recent loss 0.894 / 0.890 / 0.889; correct favorites 47 / 49 / 53 | Full reference retained; no clearly superior simpler alternative | [18](reports/18_contribution_audit.md) |
 | Individual removal of each of the five numeric features | No removal has a clear adjusted loss advantage; remaining history features can substitute for one another | Retain current feature set pending stronger evidence | [18](reports/18_contribution_audit.md) |
 | Accuracy, Brier, calibration and annual-stability diagnostics | Historical edge over chance; average confidence broadly consistent with accuracy; small calibration cohorts | Ongoing evaluation protocol, not additional inputs | [16](reports/16_model_diagnostics.md) |
+| Recent wins × office scale | Started source collection: four dated application staff totals; interaction and main-effects comparison specified | Pending coverage and historical joins; no fitted result | [22](reports/22_capacity_proxy_test_plan.md) |
 | Selection-process / missing-input review | Identified workload, assigned team, delivery performance and possible pre-interview application support; historical availability unverified | Candidate collection priorities only; no feature trained | [21](reports/21_selection_process_feature_review.md) |
 | Project–firm fit source audit | Recurring MSBA status tables plus distributed district briefs/applications; 312/312 IDs recovered from one 2019 report; four-project brief check | Source inventory proceeds; no model feature or gain established | [20](reports/20_project_fit_sources.md) |
 | Close/confident/shared-error and score-contribution analysis | 43/46 recent errors shared across three model levels; 31 actual winners rank second | Guides the next data investigation; no new model promoted | [19](reports/19_error_audit.md) |
@@ -84,6 +85,10 @@ Historical coverage, dated joins and finalist-level evidence remain to be establ
 See also the [selection-process review](reports/21_selection_process_feature_review.md) for missing
 inputs, prediction-stage distinctions and collection priorities. Prior renovation/new-build
 experience remains a valid candidate even when the target solution is undecided.
+
+The agreed next capacity-proxy test is [recent wins × office scale](reports/22_capacity_proxy_test_plan.md),
+retaining both main effects and using dated staffing only. The first four application staff
+observations are collected; broader historical coverage is required before fitting.
 
 ### Keeping these tables current
 
