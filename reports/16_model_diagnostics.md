@@ -112,7 +112,7 @@ No IDs or outcomes are modified here. The audit counts only additional strictly 
 3. Preserve exactly the original ranking outcomes and evaluation windows. Retune the unchanged M2 + location specification with the same nested walk-forward grid. Save corrected data as a separate sensitivity experiment and preserve this frozen reference.
 4. Compare paired log loss, accuracy, Brier and affected/unaffected cases. Decide from the whole sample, not just the Reading example. Record that this remains an exploratory historical test, not a new untouched holdout.
 
-This is the concrete next experiment selected from the diagnosis. It has **not** been run or applied to the reference model in this evaluation.
+The follow-up is now complete in [Report 17](17_alias_sensitivity.md). It repairs the documented histories but produces only a small, unresolved recent gain. Corrected data and model outputs are stored separately; the reference evaluated here remains unchanged.
 
 ## Reproduce and limits
 

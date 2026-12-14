@@ -98,8 +98,16 @@ Run `python scripts/build_finalist_patterns.py` to reproduce.
 [Evaluation and diagnosis](reports/16_model_diagnostics.md) reconstructs the frozen M2 +
 location probabilities and checks accuracy, calibration, annual stability and costly errors.
 On 99 recent rankings, favorites win 52/99 (52.5%) against a 36.9% chance expectation.
-The concrete follow-up is a separate test of the already documented firm-name splits;
-the reference model remains frozen. Run `python scripts/build_model_diagnostics.py`.
+The firm-name sensitivity test is now complete in Report 17;
+the original reference model remains frozen. Run `python scripts/build_model_diagnostics.py`.
+
+## Firm-name pooling sensitivity (December 2026)
+
+[Documented spelling-pair retest](reports/17_alias_sensitivity.md) rebuilds histories from
+source tables under eight reviewed pairs. Recent loss moves from 0.892 to 0.889 and
+favorites from 52/99 to 53/99, but the gain interval includes zero and the longer-window
+loss is slightly worse. Corrected data and results are separate from the frozen reference.
+Run `python scripts/build_alias_sensitivity.py`.
 
 ## Models
 
@@ -130,6 +138,7 @@ Project-level facts such as year or grade do not, by themselves, choose a winner
 - `reports/07_local_contrasts.md` — district incumbents, the 2025–2026 cost band, and the near-duplicate spelling recount.
 - `reports/08_arrowstreet.md` — Arrowstreet’s rank-1 results against the seats it held, and against firms with a similar number of lists.
 - `reports/09_price_calibration.md` — a within-list price from earlier rank-1 counts, its calibration, and a walk-forward exponent.
+- `reports/17_alias_sensitivity.md` — documented name pooling with rebuilt histories, fixed-setting and retuned comparisons.
 - `reports/16_model_diagnostics.md` — frozen-model accuracy, calibration, stability, error audit and selected follow-up experiment.
 - `reports/15_finalist_patterns.md` — four history additions and finalist timing, with paired uncertainty and stronger shrinkage for new terms.
 - `reports/14_mlp_benchmark.md` — small MLP versus M2 + location and an input-matched linear control.

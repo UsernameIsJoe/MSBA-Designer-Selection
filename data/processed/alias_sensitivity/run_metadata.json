@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-14",
+  "pairs": 8,
+  "source_rebuild_reproduced": true,
+  "frozen_probabilities_reproduced_atol": 1e-10,
+  "choice_collisions": 0,
+  "original_firms": 82,
+  "pooled_firms": 76,
+  "half_lives": [
+    2.0,
+    5.0,
+    10.0
+  ],
+  "taus": [
+    10.0,
+    25.0,
+    50.0
+  ],
+  "ridges": [
+    0.1,
+    0.3,
+    1.0,
+    3.0,
+    10.0,
+    30.0,
+    100.0
+  ],
+  "firm_ridges": [
+    1.0,
+    3.0,
+    10.0,
+    30.0
+  ],
+  "outer_start": 2014,
+  "inner_years": 4,
+  "bootstrap_draws": 2000,
+  "seed": 20261020,
+  "inputs": {
+    "data/processed/competitors.csv": "953bcb71cec84019396a144f6312ddf21ee83934c628ec030e5b08567f120b46",
+    "data/processed/selection_events.csv": "8b240442ae00b1ed4b17b8efdeb7f4af236699c35868cfe82c41878d2d1056f2",
+    "data/processed/model_frame.csv": "1d793583383ca71452dc3a15fb7572b1a79c2e8d95c6b9501c960735537d713a",
+    "data/processed/near_duplicate_resolution.csv": "f730ccf4dea2dcb23296819915613b020cefb3fd72b8746975b5445cb577a561",
+    "data/reference/selection_locations.csv": "e3b76aea5dcd28bdeaf6230cbb7bdd23fdf214bba8a363a1cbbdb5fb54658452",
+    "data/processed/m2_budget_location/chosen_hyperparameters.csv": "0a1ba523cb42e0b297e51a23de1db1102b46c5c0aef713edef1313ea27a138f0",
+    "data/processed/model_diagnostics/predictions.csv": "59faf26ff7e803ab984dd9113f19cd3d545f942d07637c92cec11abf12591113",
+    "data/processed/model_diagnostics/run_metadata.json": "3056ab5256474532ac3753928410a5c04acb410bc39cf05f02fd3ff76f8e22d7"
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0"
+}
