@@ -46,3 +46,13 @@ The requested existing-data sensitivity is completed in reports/23_capacity_prox
 It uses current staffing explicitly retrospectively, while activity-only inputs use strictly
 earlier results. Do not present that sensitivity as historical staffing validation or rerun it
 as if untested. No extension was adopted; the dated-staff primary remains coverage-limited.
+
+## Prior project evidence and prospective forecasts
+
+Report 24 completes the first four-snapshot scope/scale collection and six-extension test.
+None was adopted. Do not repeat the source audit as if only the original 2019 ID probe exists.
+Keep source-date assumptions explicit; board date plus 90 days is conservative but is not
+verified publication timing. Preserve full choice sets, project IDs, field provenance and unknowns.
+Future forecasts live in data/prospective. Never overwrite frozen probabilities or backdate
+a forecast. Record subsequent sourced outcomes separately in outcomes.csv; do not count
+already-known outcomes as prospective predictions. This workflow is not automatically scheduled.

@@ -29,7 +29,7 @@ is preserved; corrected inputs and predictions are in `data/processed/alias_sens
 | Corrected firm identities | Eight documented spelling/suffix pairs pooled; histories rebuilt from source tables; joint teams and ambiguous pairs kept separate | [Identity sensitivity](reports/17_alias_sensitivity.md); adopted for identity consistency, with no resolved performance gain |
 | Within-list softmax | Convert scores to probabilities summing to one across the published finalists | [Choice-model implementation](src/msba_dsp/models/walk_forward.py) |
 | Project–firm fit provenance rules | New inputs require dated sources, reviewed project/firm joins and explicit missingness; no fit feature adopted yet | [Source audit](reports/20_project_fit_sources.md) |
-| Temporal validation and training-only scaling | Nested walk-forward; train before each test year, tune on earlier folds; no same-day history updates | [Validation and diagnostics](reports/16_model_diagnostics.md) |
+| Temporal validation and training-only scaling | Nested walk-forward; train before each test year, tune on earlier folds; no same-day history updates; first prospective forecast frozen December 14 | [Validation and diagnostics](reports/16_model_diagnostics.md), [prospective record](data/prospective/README.md) |
 
 ### What we have tried
 
@@ -58,6 +58,7 @@ for its matched comparisons. No unresolved point gain alone promotes a model.
 | Three model levels: wins + location; full history without firm effects; full model | Corrected recent loss 0.894 / 0.890 / 0.889; correct favorites 47 / 49 / 53 | Full reference retained; no clearly superior simpler alternative | [18](reports/18_contribution_audit.md) |
 | Individual removal of each of the five numeric features | No removal has a clear adjusted loss advantage; remaining history features can substitute for one another | Retain current feature set pending stronger evidence | [18](reports/18_contribution_audit.md) |
 | Accuracy, Brier, calibration and annual-stability diagnostics | Historical edge over chance; average confidence broadly consistent with accuracy; small calibration cohorts | Ongoing evaluation protocol, not additional inputs | [16](reports/16_model_diagnostics.md) |
+| Dated prior-project scope and scale | Four MSBA snapshots: 644 distinct projects, 183 scale links; six extensions tested. Informative 2021–2026 reference loss 0.8392 vs scope 0.8827, enrollment 0.8637, area 0.8620, cost 0.8660 | None adopted. Sparse snapshots and board-date +90-day availability assumption; preserve the reference | [24](reports/24_prior_project_experience.md) |
 | Recent wins/finals × staff scale, with main-effect controls | Nine challengers tested; all worsen recent loss vs 0.8892 reference. Wins × size: 0.8996; finals × size: 0.8939 | No addition adopted. Size tests use current profiles retrospectively; historical-staff primary remains pending | [22](reports/22_capacity_proxy_test_plan.md), [23](reports/23_capacity_proxy_results.md) |
 | Selection-process / missing-input review | Identified workload, assigned team, delivery performance and possible pre-interview application support; historical availability unverified | Candidate collection priorities only; no feature trained | [21](reports/21_selection_process_feature_review.md) |
 | Project–firm fit source audit | Recurring MSBA status tables plus distributed district briefs/applications; 312/312 IDs recovered from one 2019 report; four-project brief check | Source inventory proceeds; no model feature or gain established | [20](reports/20_project_fit_sources.md) |
@@ -69,18 +70,23 @@ December MLP and corrected-identity experiments.
 
 ### Ongoing investigation: dated project–firm fit
 
-Next, assess whether contemporaneous project briefs and earlier project records can
+Continue assessing whether contemporaneous project briefs and earlier project records can
 measure how each firm's experience matches the target project's requirements. Candidate
 dimensions include renovation/occupied-site constraints, project scale, and specialized
 educational facilities. Every target requirement and prior experience claim needs a source
 and a date establishing availability before selection. Later schematic scope and present-day
 portfolio descriptions do not, by themselves, establish what was known then.
 
-The [source feasibility audit](reports/20_project_fit_sources.md) found a recurring MSBA
-project-status backbone and district-hosted briefs/applications. A reproducible probe recovered
-312 unique IDs from a 312-project 2019 report; a four-project brief check is documented.
-Historical coverage, dated joins and finalist-level evidence remain to be established.
-**No project–firm fit feature has been trained or adopted.**
+The [first dated-portfolio collection and tests](reports/24_prior_project_experience.md) extend
+the source audit to four snapshots, 644 distinct project IDs and 183 linked scale observations.
+Prior new-build/renovation experience and maximum observed enrollment, floor area and
+construction cost were tested without eventual target values. None improved performance;
+**no portfolio feature is adopted**. Source coverage is partial and exact original posting dates
+remain unverified; tests assume a 90-day delay after each board meeting.
+
+A [prospective prediction record](data/prospective/README.md) now preserves the December 14
+forecast for West Springfield's December 15 John Ashley interviews. Outcomes will be recorded
+separately. Refreshed history is isolated from the frozen research evaluation sample.
 
 See also the [selection-process review](reports/21_selection_process_feature_review.md) for missing
 inputs, prediction-stage distinctions and collection priorities. Prior renovation/new-build

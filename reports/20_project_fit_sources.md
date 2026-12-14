@@ -57,3 +57,7 @@ Next gate: establish a sufficiently broad dated inventory and reproducible joins
 ## Follow-up clarification
 
 The [selection-process review](21_selection_process_feature_review.md) distinguishes prior firm experience from target-match measures: earlier known renovation/new-build experience and budgets remain valid candidates when the target solution is undecided. It also prioritizes active workload, assigned personnel and review-stage evidence. No new feature has been trained.
+
+## Dated-portfolio follow-up completed
+
+[Report 24](24_prior_project_experience.md) extends collection to four snapshots and tests six scope/scale additions. None is adopted. Historical posting dates are not fully verified, and the tests explicitly assume board date plus 90 days. The first prospective forecast is now frozen separately.

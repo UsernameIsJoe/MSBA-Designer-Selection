@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-14",
+  "status": "completed",
+  "availability": "board meeting date + 90 days assumed; exact original posting dates unverified",
+  "target_inputs": "none: prior-firm portfolio only",
+  "scope": "Core Program portfolio observations, not comprehensive firm experience or completed work",
+  "specs": {
+    "reference": [],
+    "portfolio_count": [
+      "portfolio_count"
+    ],
+    "scope": [
+      "portfolio_count",
+      "known_scope_count",
+      "new_count",
+      "renovation_count"
+    ],
+    "enrollment": [
+      "portfolio_count",
+      "has_enrollment",
+      "max_enrollment"
+    ],
+    "area": [
+      "portfolio_count",
+      "has_area",
+      "max_area"
+    ],
+    "budget": [
+      "portfolio_count",
+      "has_budget",
+      "max_budget"
+    ],
+    "all": [
+      "portfolio_count",
+      "known_scope_count",
+      "new_count",
+      "renovation_count",
+      "has_enrollment",
+      "max_enrollment",
+      "has_area",
+      "max_area",
+      "has_budget",
+      "max_budget"
+    ]
+  },
+  "inputs": {
+    "data/processed/alias_sensitivity/rebuilt_model_frame.csv": "b77ac4bfc27ecaa35a73191777810dcdf33787f2c827621e1aeb1d5c658d63c7",
+    "data/processed/alias_sensitivity/predictions.csv": "0d007c2096041d6a8a228d27eb4649f28ed848dbfb10c35a41e99b7b71d4fbe0",
+    "data/processed/project_experience/status_inventory.csv": "31f91478cce86696f40a8c63f00149437ec5e66770065e62837cb8ef370c543f",
+    "data/processed/project_experience/scale_inventory.csv": "ad06357ecd64edc6dada2c30c29a5702c8d0bfc240a007c3a3dfc6c0240502e9",
+    "data/processed/project_experience/sources.json": "9c618b9aa956eac837ed3362648c271834c1fc5fa81d3de5ff67acc9e6d2d00e"
+  },
+  "reference_replay_max_error": 7.901457266257239e-12,
+  "grid": {
+    "half_lives": [
+      2.0,
+      5.0,
+      10.0
+    ],
+    "taus": [
+      10.0,
+      25.0,
+      50.0
+    ],
+    "ridges": [
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "firm_ridges": [
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ]
+  },
+  "inner_years": 4,
+  "bootstrap_draws": 2000,
+  "seed": 20261020
+}

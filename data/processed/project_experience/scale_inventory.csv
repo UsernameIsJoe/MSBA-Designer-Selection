@@ -1,0 +1,191 @@
+scale_label,page,enrollment,area_sqft,construction_budget,match_count,msba_project_id,match_status,snapshot
+Bourne Peebles Elementary School,48,460,73348,30910366.0,1,201400360010,exact normalized district/school,2019
+Cape Cod Region Voc Tech Cape Cod Region Voc Tech,48,650,220880,104223800.0,1,201408150605,exact normalized district/school,2019
+Dedham Early Childhood Center,48,200,50988,23213553.0,1,201200730005,exact normalized district/school,2019
+Hanover Sylvester,48,560,90975,23075675.0,1,201301220015,exact normalized district/school,2019
+Ludlow Chapin Street Elementary School,48,630,106250,45754614.0,1,201501610020,exact normalized district/school,2019
+Marlborough Richer,48,610,111437,47831946.0,1,201501700025,exact normalized district/school,2019
+Middleborough Middleborough High,48,720,166650,83582398.0,1,201401820505,exact normalized district/school,2019
+Narragansett Templeton Center,48,580,92735,36522000.0,1,200807200020,exact normalized district/school,2019
+Natick J F Kennedy Middle Sch,48,1000,182195,87559890.0,0,,unmatched; excluded,2019
+Needham Hillside Elementary,48,430,90975,45465414.0,1,201301990035,exact normalized district/school,2019
+North Middlesex North Middlesex Reg,48,870,180530,64995000.0,1,201107350505,exact normalized district/school,2019
+Revere Staff Sargent James J. Hill Elementary School,48,690,103650,31975839.0,1,201002480035,exact normalized district/school,2019
+Scituate Gates Intermediate School,48,710,164803,52596801.0,1,201202640305,exact normalized district/school,2019
+Taunton Mulcahey Elementary School,48,735,119693,50074205.0,1,201402930015,exact normalized district/school,2019
+Woburn Wyman,48,410,70701,27017841.0,1,201203470060,exact normalized district/school,2019
+Attleboro Attleboro High,48,1725,476425,223088312.0,1,201400160505,exact normalized district/school,2019
+Beverly Briscoe Middle,48,1395,231509,90129432.0,1,201300300305,exact normalized district/school,2019
+Billerica Billerica Memorial High School,48,1610,325191,140773848.0,1,201300310505,exact normalized district/school,2019
+Blue Hills Voc Blue Hills Reg Voc Tech,48,900,292400,70509857.0,1,201508060605,exact normalized district/school,2019
+Boston Boston Arts Academy,48,500,153476,95976807.0,1,201300350546,exact normalized district/school,2019
+Braintree East Middle School,48,1180,184425,67736699.0,1,201300400305,exact normalized district/school,2019
+Bristol County Agr Bristol County Agr High,48,640,196151,83953900.0,1,201409100705,exact normalized district/school,2019
+Brookline Edward Devotion,48,1010,227087,92237854.0,1,201100460015,exact normalized district/school,2019
+Fall River B M C Durfee High,48,2570,501330,217839610.0,1,201400950505,exact normalized district/school,2019
+Harvard Hildreth Elementary School,48,445,85214,42999041.0,1,201501250005,exact normalized district/school,2019
+Lexington Maria Hastings,48,645,110000,52973418.0,1,201501550035,exact normalized district/school,2019
+Millis Clyde F Brown,48,515,89852,42591393.0,1,201401870005,exact normalized district/school,2019
+Minuteman Voc Tech Minuteman Regional High,48,628,257745,119200892.0,1,200908300605,exact normalized district/school,2019
+Newton Cabot,48,480,84262,36690618.0,1,201302070025,exact normalized district/school,2019
+Pittsfield Taconic High,48,920,246520,97757373.0,1,201002360510,exact normalized district/school,2019
+Quincy Reay E Sterling Middle,48,430,95732,46550994.0,1,201302430320,exact normalized district/school,2019
+Saugus Saugus High,49,1360,269070,128085356.0,1,201402620505,exact normalized district/school,2019
+Shrewsbury Beal School,49,790,141600,74111830.0,1,201502710005,exact normalized district/school,2019
+Somerville Somerville High,49,1590,369496,199051710.0,1,201302740505,exact normalized district/school,2019
+Springfield Brightwood,49,800,150500,66941200.0,1,201502810025,exact normalized district/school,2019
+Stoughton Stoughton High,49,1065,214860,100961191.0,1,201302850505,exact normalized district/school,2019
+Triton Pine Grove,49,415,87674,30191749.0,1,201507730025,exact normalized district/school,2019
+Westport Westport Junior/Senior High School,49,860,187100,79880726.0,1,201403310305,exact normalized district/school,2019
+Worcester South High Community,49,1420,359994,172861181.0,1,201403480520,exact normalized district/school,2019
+Amesbury Amesbury Elementary,57,425,98195,48976932.0,1,201500070005,exact normalized district/school,2022
+Braintree South Middle School,57,800,145846,69181416.0,1,201600400310,exact normalized district/school,2022
+Bridgewater-Raynham Mitchell Elementary School,57,740,132045,51185151.0,1,201606250002,exact normalized district/school,2022
+Dennis-Yarmouth Mattacheese Middle,57,940,186500,93744492.0,1,201506450305,exact normalized district/school,2022
+Easthampton Maple,57,1010,177370,84831000.0,1,201400860010,exact normalized district/school,2022
+Easton Center School,57,760,148422,74886581.0,1,201600880003,exact normalized district/school,2022
+Foxborough Mabelle M Burrell,57,270,61455,25900000.0,1,201500990015,exact normalized district/school,2022
+Gardner Waterford Street,57,925,147120,61556403.0,1,201601030020,exact normalized district/school,2022
+Ludlow Chapin Street Elementary School,57,630,106250,42923929.0,1,201501610020,exact normalized district/school,2022
+Middleborough Middleborough High,57,720,166650,79515000.0,1,201401820505,exact normalized district/school,2022
+Millbury Raymond E. Shaw Elementary,57,550,90266,44482548.0,1,201601860025,exact normalized district/school,2022
+Natick J F Kennedy Middle,57,1000,182195,79110300.0,1,201501980305,exact normalized district/school,2022
+Orange Dexter Park,57,520,97115,45730728.0,1,201602230010,exact normalized district/school,2022
+Rockland Jefferson Elementary School,57,760,120672,68549754.0,1,201602510060,exact normalized district/school,2022
+Swampscott Hadley,57,900,153855,77937159.0,1,201702910010,exact normalized district/school,2022
+Taunton Mulcahey Elementary School,57,735,119693,42460700.0,1,201402930015,exact normalized district/school,2022
+Wareham Minot Forest,57,1020,159989,60117573.0,1,201503100017,exact normalized district/school,2022
+West Springfield Philip G Coburn,57,585,119800,43537700.0,1,201503320007,exact normalized district/school,2022
+Westwood Paul Hanlon,57,560,113141,70380680.0,1,201703350015,exact normalized district/school,2022
+Acton-Boxborough C.T. Douglas Elementary,57,990,174759,88737490.0,1,201606000020,exact normalized district/school,2022
+Andover West Elementary,57,925,191028,119178907.0,1,201700090025,exact normalized district/school,2022
+Arlington Arlington High,57,1755,408590,234287346.0,1,201500100505,exact normalized district/school,2022
+Ashland David Mindess,57,635,104885,67725296.0,1,201700140015,exact normalized district/school,2022
+Attleboro Attleboro High,57,1725,476425,223088312.0,1,201400160505,exact normalized district/school,2022
+Belmont Belmont High,57,2215,455100,239790693.0,1,201500260505,exact normalized district/school,2022
+Boston Boston Arts Academy,57,500,153476,102921915.0,1,201300350546,exact normalized district/school,2022
+Boston Quincy Upper School,57,650,178024,146812305.0,1,201000350565,exact normalized district/school,2022
+Bristol County Agricultural Bristol County Agricultural High,57,640,196151,84548305.0,1,201409100705,exact normalized district/school,2022
+Central Berkshire Wahconah Regional High,57,460,122760,59585032.0,1,201506350505,exact normalized district/school,2022
+Danvers Ivan G Smith,57,465,82728,40678125.0,1,201500710032,exact normalized district/school,2022
+Fall River B M C Durfee High,57,2570,501330,217839610.0,1,201400950505,exact normalized district/school,2022
+Framingham Fuller Middle,57,630,136790,77377558.0,1,201501000305,exact normalized district/school,2022
+Gloucester East Gloucester Elementary,57,440,90461,51925531.0,1,201601070020,exact normalized district/school,2022
+Harvard Hildreth Elementary School,58,445,85214,42995738.0,1,201501250005,exact normalized district/school,2022
+Lowell Lowell High,58,3520,622777,270444856.0,1,201401600505,exact normalized district/school,2022
+Manchester Essex Regional Manchester Memorial Elementary,58,335,77102,41142103.0,1,201506980010,exact normalized district/school,2022
+Marblehead Elbridge Gerry,58,450,81935,43786427.0,1,201501680015,exact normalized district/school,2022
+Northbridge W Edward Balmer,58,1030,167352,77447743.0,1,201502140001,exact normalized district/school,2022
+Peabody William A Welch Sr,58,390,59025,23348836.0,1,201802290027,exact normalized district/school,2022
+Pentucket Pentucket Regional Sr High,58,965,211700,118540836.0,1,201507450505,exact normalized district/school,2022
+Saugus Saugus High,58,1360,269070,127634485.0,1,201402620505,exact normalized district/school,2022
+Sharon Sharon High,58,1250,240204,125792153.0,1,201602660505,exact normalized district/school,2022
+Somerville Somerville High,58,1590,369496,203912277.0,1,201302740505,exact normalized district/school,2022
+Springfield Brightwood,58,800,150500,65363435.0,1,201502810025,exact normalized district/school,2022
+Springfield William N Deberry,58,800,155990,76956270.0,1,201602810045,exact normalized district/school,2022
+Stoneham Stoneham High,58,695,207077,153418660.0,1,201802840505,exact normalized district/school,2022
+Tewksbury Louise Davy Trahan,58,790,139457,77450806.0,1,201502950025,exact normalized district/school,2022
+Waltham Waltham Sr High,58,1830,414854,298923790.0,1,201403080505,exact normalized district/school,2022
+Westborough Annie E Fales,58,400,70242,45627177.0,1,201603210010,exact normalized district/school,2022
+Westport Westport Junior/Senior High School,58,860,187100,77976264.0,1,201403310305,exact normalized district/school,2022
+Weymouth Maria Weston Chapman Middle School,58,1470,252170,128105641.0,1,201503360020,exact normalized district/school,2022
+Worcester Doherty Memorial High,58,1670,421858,238910676.0,1,201603480512,exact normalized district/school,2022
+Worcester South High Community,58,1420,359994,171720000.0,1,201403480520,exact normalized district/school,2022
+Amesbury Amesbury Elementary,55,425,98195,48976932.0,1,201500070005,exact normalized district/school,2023
+Braintree South Middle School,55,800,145846,69181416.0,1,201600400310,exact normalized district/school,2023
+Bridgewater-Raynham Mitchell Elementary School,55,740,132045,51185151.0,1,201606250002,exact normalized district/school,2023
+Dennis-Yarmouth Mattacheese Middle,55,940,186500,83843640.0,1,201506450305,exact normalized district/school,2023
+Easthampton Maple,55,1010,177370,84831000.0,1,201400860010,exact normalized district/school,2023
+Easton Center School,55,760,148422,74886581.0,1,201600880003,exact normalized district/school,2023
+Fitchburg Crocker Elementary,55,845,115788,49774500.0,1,201600970016,exact normalized district/school,2023
+Foxborough Mabelle M Burrell,55,270,61455,25900000.0,1,201500990015,exact normalized district/school,2023
+Gardner Waterford Street,55,925,147120,61556403.0,1,201601030020,exact normalized district/school,2023
+Middleborough Middleborough High,55,720,166650,79515000.0,1,201401820505,exact normalized district/school,2023
+Millbury Raymond E. Shaw Elementary,55,550,90266,44482548.0,1,201601860025,exact normalized district/school,2023
+Natick J F Kennedy Middle,55,1000,182195,79110300.0,1,201501980305,exact normalized district/school,2023
+Nauset Nauset Regional High,55,905,214250,104708165.0,1,201606600505,exact normalized district/school,2023
+Orange Dexter Park,55,520,97115,45730728.0,1,201602230010,exact normalized district/school,2023
+Randolph Elizabeth G Lyons Elementary,55,315,74720,41576611.0,1,201702440020,exact normalized district/school,2023
+Rockland Jefferson Elementary School,55,760,120672,68549754.0,1,201602510060,exact normalized district/school,2023
+Swampscott Hadley,55,900,153855,77937159.0,1,201702910010,exact normalized district/school,2023
+Wareham Minot Forest,55,1020,159989,60117573.0,1,201503100017,exact normalized district/school,2023
+West Springfield Philip G Coburn,55,585,119800,43537700.0,1,201503320007,exact normalized district/school,2023
+Westfield Franklin Ave,55,395,88495,50430464.0,1,201803250015,exact normalized district/school,2023
+Westwood Paul Hanlon,55,560,113141,70380680.0,1,201703350015,exact normalized district/school,2023
+Acton-Boxborough C.T. Douglas Elementary,55,990,174759,88737490.0,1,201606000020,exact normalized district/school,2023
+Andover West Elementary,55,925,191028,119178907.0,1,201700090025,exact normalized district/school,2023
+Arlington Arlington High,55,1755,408590,234287346.0,1,201500100505,exact normalized district/school,2023
+Ashland David Mindess,55,635,104885,67725296.0,1,201700140015,exact normalized district/school,2023
+Attleboro Attleboro High,55,1725,476425,223088312.0,1,201400160505,exact normalized district/school,2023
+Belmont Belmont High,55,2215,445100,239790693.0,1,201500260505,exact normalized district/school,2023
+Boston Boston Arts Academy,55,500,153476,102921915.0,1,201300350546,exact normalized district/school,2023
+Boston Carter Developmental Center,55,60,86130,0.0,0,,unmatched; excluded,2023
+Boston Quincy Upper School,55,650,178024,146812305.0,1,201000350565,exact normalized district/school,2023
+Central Berkshire Wahconah Regional High,55,460,122760,59585032.0,1,201506350505,exact normalized district/school,2023
+Gloucester East Gloucester Elementary,55,440,90461,51925531.0,1,201601070020,exact normalized district/school,2023
+Groton-Dunstable Florence Roche,55,645,109855,61541339.0,1,201706730010,exact normalized district/school,2023
+Lawrence Henry K Oliver,55,1000,162000,104899839.0,1,201601490050,exact normalized district/school,2023
+Lowell Lowell High,55,3520,622777,270444856.0,1,201401600505,exact normalized district/school,2023
+Manchester Essex Regional Manchester Memorial Elementary,55,335,77102,41142103.0,1,201506980010,exact normalized district/school,2023
+Northbridge W Edward Balmer,55,1030,167352,77447743.0,1,201502140001,exact normalized district/school,2023
+Peabody William A Welch Sr,55,390,59025,23348836.0,1,201802290027,exact normalized district/school,2023
+Pentucket Pentucket Regional Sr High,56,965,211700,118540836.0,1,201507450505,exact normalized district/school,2023
+Sharon Sharon High,56,1250,240204,125792153.0,1,201602660505,exact normalized district/school,2023
+Somerset Somerset Middle School,56,590,124200,69956365.0,1,201702730305,exact normalized district/school,2023
+Somerville Somerville High,56,1590,369496,203912277.0,1,201302740505,exact normalized district/school,2023
+Springfield William N Deberry,56,800,155990,76956270.0,1,201602810045,exact normalized district/school,2023
+Stoneham Stoneham High,56,695,207077,153418660.0,1,201802840505,exact normalized district/school,2023
+Tewksbury Louise Davy Trahan,56,790,139457,77450806.0,1,201502950025,exact normalized district/school,2023
+Walpole Bird Middle,56,905,162193,92599826.0,1,201803070305,exact normalized district/school,2023
+Waltham Waltham Sr High,56,1830,414854,298923790.0,1,201403080505,exact normalized district/school,2023
+Westborough Annie E Fales,56,400,70242,45627177.0,1,201603210010,exact normalized district/school,2023
+Westport Westport Junior/Senior High School,56,860,187100,77976264.0,1,201403310305,exact normalized district/school,2023
+Weymouth Maria Weston Chapman Middle School,56,1470,252170,128105641.0,1,201503360020,exact normalized district/school,2023
+Worcester Doherty Memorial High,56,1670,421858,238910676.0,1,201603480512,exact normalized district/school,2023
+Amherst Fort River Elementary,59,575,105750,81337167.0,1,201900080020,exact normalized district/school,2025
+Braintree South Middle,59,800,145846,69181416.0,1,201600400310,exact normalized district/school,2025
+Bristol-Plymouth Regional Voc Tech Bristol-Plymouth Voc Tech,59,1434,419765,238460831.0,0,,unmatched; excluded,2025
+Dennis-Yarmouth Dennis-Yarmouth Middle,59,940,186500,83843640.0,1,201506450305,exact normalized district/school,2025
+Fitchburg Crocker Elementary,59,845,115788,57872519.0,1,201600970016,exact normalized district/school,2025
+Haverhill Consentino,59,1080,183128,125097100.0,1,201801280100,exact normalized district/school,2025
+Hingham Wm L Foster Elementary,59,605,126385,89428625.0,1,201901310010,exact normalized district/school,2025
+Holyoke William R. Peck,59,550,107475,70580780.0,1,202001370030,exact normalized district/school,2025
+Hopkinton Elmwood,59,1195,175002,124954689.0,1,202001390010,exact normalized district/school,2025
+Lawrence Francis M Leahy,59,1000,173520,93191000.0,1,201701490040,exact normalized district/school,2025
+Maynard Green Meadow,59,395,90300,66900000.0,1,201901740010,exact normalized district/school,2025
+Nauset Nauset Regional High,59,905,214250,134384000.0,1,201606600505,exact normalized district/school,2025
+New Bedford John B Devalles,59,760,124160,96578877.0,1,202002010050,exact normalized district/school,2025
+Newton Countryside,59,465,76000,60315100.0,1,202002070040,exact normalized district/school,2025
+Randolph North Randolph Elementary,59,315,74720,42461700.0,1,201702440020,exact normalized district/school,2025
+Swampscott Hadley,59,900,153855,80609000.0,1,201702910010,exact normalized district/school,2025
+Watertown Watertown High,59,720,258914,147961000.0,1,201703140505,exact normalized district/school,2025
+Webster Bartlett High,59,445,161436,77065000.0,1,201803160505,exact normalized district/school,2025
+Westfield Franklin Ave,59,395,88495,52542787.0,1,201803250015,exact normalized district/school,2025
+Whitman-Hanson Whitman Middle,59,675,138605,106669882.0,1,201907800310,exact normalized district/school,2025
+Winchester Lynch Elementary,59,520,103523,68216500.0,1,201903440020,exact normalized district/school,2025
+Andover West Elementary,59,925,191028,136311316.0,1,201700090025,exact normalized district/school,2025
+Arlington Arlington High,59,1755,408590,234287346.0,1,201500100505,exact normalized district/school,2025
+Ashland David Mindess,59,635,104885,68794041.0,1,201700140015,exact normalized district/school,2025
+Attleboro Attleboro High,59,1725,476425,223088312.0,1,201400160505,exact normalized district/school,2025
+Boston Carter Developmental Center,59,60,86130,87407376.0,0,,unmatched; excluded,2025
+Boston Quincy Upper,59,650,178024,177600000.0,1,201000350565,exact normalized district/school,2025
+Brookline Pierce,59,725,246123,168022660.0,1,201800460040,exact normalized district/school,2025
+Clinton Clinton Middle,59,700,136000,114295892.0,1,202000640305,exact normalized district/school,2025
+East Longmeadow East Longmeadow High,59,800,191796,147537913.0,1,201900870505,exact normalized district/school,2025
+Greater Fall River Regional Voc Tech Diman Regional Voc Tech High,59,1500,394650,244287794.0,0,,unmatched; excluded,2025
+Lawrence Henry K Oliver,59,1000,162000,117148369.0,1,201601490050,exact normalized district/school,2025
+Lowell Lowell High,59,3520,622777,305210277.0,1,201401600505,exact normalized district/school,2025
+Lynn Pickering Middle,60,1100,183084,133993738.0,1,202001630420,exact normalized district/school,2025
+Nashoba Nashoba Regional,60,925,209529,199134701.0,1,201907250505,exact normalized district/school,2025
+Northeast Metropolitan Regional Voc Tech Northeast Metro Reg Voc,60,1600,386630,243591092.0,0,,unmatched; excluded,2025
+Norwood Dr. Philip O. Coakley Middle,60,1070,187840,115583497.0,1,201802200305,exact normalized district/school,2025
+Somerset Somerset Middle,60,590,124200,69956365.0,1,201702730305,exact normalized district/school,2025
+Spencer-E Brookfield David Prouty High,60,305,126823,91217674.0,1,201807670505,exact normalized district/school,2025
+Stoneham Stoneham High,60,695,207077,175983887.0,1,201802840505,exact normalized district/school,2025
+Tri County Tri County Reg Voc Tech,60,1000,281500,233267235.0,0,,unmatched; excluded,2025
+Tyngsborough Tyngsborough Middle,60,480,112784,65755571.0,1,201803010305,exact normalized district/school,2025
+Walpole Bird Middle,60,905,162193,92599826.0,1,201803070305,exact normalized district/school,2025
+Waltham Waltham Sr High,60,1830,414854,298923790.0,1,201403080505,exact normalized district/school,2025
+Wellesley Ernest F Upham,60,365,80039,56244898.0,1,201703170050,exact normalized district/school,2025
+Westport Westport Middle-High,60,860,187100,77976264.0,1,201403310305,exact normalized district/school,2025
+Worcester Doherty Memorial High,60,1670,421858,267008356.0,1,201603480512,exact normalized district/school,2025

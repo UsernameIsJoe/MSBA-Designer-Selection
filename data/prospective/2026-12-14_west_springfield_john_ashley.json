@@ -1,0 +1,36 @@
+{
+  "frozen_on": "2026-12-14",
+  "decision_date": "2026-12-15",
+  "project": "John Ashley Elementary School, West Springfield",
+  "prediction_stage": "after shortlist, before interviews",
+  "outcome_status": "pending",
+  "model": "corrected M2 + location",
+  "training_rows": 763,
+  "training_last_year": 2025,
+  "history_last_date": "2026-11-17",
+  "new_completed_rankings": 2,
+  "hyperparameters": {
+    "half_life": 2.0,
+    "tau": 10.0,
+    "ridge": 10.0,
+    "firm_ridge": 1.0
+  },
+  "source_snapshots": [
+    {
+      "path": "data/prospective/sources/2026-12-14_DSP_Agenda.pdf",
+      "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/11/DSP_Agenda.pdf",
+      "sha256": "84449ecb61336d01203363441b02811303a0da05034159d4e9e72e41d68883d4"
+    },
+    {
+      "path": "data/prospective/sources/2026-12-14_DSP_results.xlsx",
+      "url": "https://www.massschoolbuildings.org/wp-content/uploads/2026/10/DSP_Meeting_Results_Chart.xlsx",
+      "sha256": "2cabf83bf66436f45e24489c15248feb001740cdcf12f57c4ed51f4b12c203b8"
+    }
+  ],
+  "training_input_sha256": "b77ac4bfc27ecaa35a73191777810dcdf33787f2c827621e1aeb1d5c658d63c7",
+  "note": "Not a performance estimate. Do not edit frozen probabilities; record eventual results separately. No new scope/scale challenger deployed.",
+  "reference_commit": "2f75ef867464357559eabcda030abb19b8210f45",
+  "parameter_file_sha256": "4e9b0e281ab2d06ec9cc67853732eb6e1b8f2947a4839b547b76f4cb0212cdc7",
+  "location_file_sha256": "e17827e458d146d0487ba0a0de21c64f434b375636301fd6104e2a01606324ae",
+  "forecast_csv_sha256": "ad6c87a91506aa6260b0952bfc670f93f16c51926eaeddd576d83846e69105ce"
+}

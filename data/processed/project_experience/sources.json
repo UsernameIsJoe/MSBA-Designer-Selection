@@ -1,0 +1,50 @@
+[
+  {
+    "snapshot": "2019",
+    "board_date": "2019-12-11",
+    "source_url": "https://www.massschoolbuildings.org/wp-content/uploads/2019/11/Project-Overview-Report-December-2019-Final-Merged.pdf",
+    "sha256": "610078f332b69eaea00f446a544376143db9f841277fd902aae70c168498ced8",
+    "bytes": 3833221,
+    "status_rows": 312,
+    "declared_projects": 312,
+    "scale_rows": 39,
+    "scale_matches": 38,
+    "retrieved_utc": "2026-12-14T18:21:13.119458+00:00"
+  },
+  {
+    "snapshot": "2022",
+    "board_date": "2022-12-21",
+    "source_url": "https://www.massschoolbuildings.org/wp-content/uploads/2023/01/4.-Project-Overview-Report-December-2022-Final.pdf",
+    "sha256": "6614e08d2e379bb8591cb092534573f9da3383245777c8ce12d6e8609cd474e6",
+    "bytes": 2199032,
+    "status_rows": 310,
+    "declared_projects": 310,
+    "scale_rows": 53,
+    "scale_matches": 53,
+    "retrieved_utc": "2026-12-14T18:21:15.612161+00:00"
+  },
+  {
+    "snapshot": "2023",
+    "board_date": "2023-06-21",
+    "source_url": "https://www.massschoolbuildings.org/wp-content/uploads/2023/06/Project-Overview-Report-June-2023-Final.pdf",
+    "sha256": "a125cd70d1665f357db2c8f566394c44cf436e817cb62005dedb6209532e545b",
+    "bytes": 2509645,
+    "status_rows": 317,
+    "declared_projects": 317,
+    "scale_rows": 51,
+    "scale_matches": 50,
+    "retrieved_utc": "2026-12-14T18:21:18.184374+00:00"
+  },
+  {
+    "snapshot": "2025",
+    "board_date": "2025-12-12",
+    "source_url": "https://www.massschoolbuildings.org/wp-content/uploads/2025/12/Project_Overview_Report_December_2025.pdf",
+    "sha256": "de273a216bccf898fc38dc331d40541d65ca55edd22fe4256a8f8eb8af80869f",
+    "bytes": 2543004,
+    "status_rows": 424,
+    "declared_projects": 424,
+    "scale_rows": 47,
+    "scale_matches": 42,
+    "retrieved_utc": "2026-12-14T18:21:20.988276+00:00"
+  }
+]
