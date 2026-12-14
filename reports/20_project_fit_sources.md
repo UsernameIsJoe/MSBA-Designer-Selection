@@ -53,3 +53,7 @@ A proposed provenance schema is `selection_id, msba_project_id, firm_id, field, 
 Run `python scripts/probe_project_fit_status.py` (standard library plus system `pdftotext`). It downloads the specific 2019 report, checks PDF content, extracts IDs, and fails if unique IDs do not match the declared count. Outputs: [ID inventory](../data/processed/project_fit/status_2019_project_ids.csv) and [hash/access metadata](../data/processed/project_fit/status_probe.json). This only validates ID extraction for one PDF; it does not validate scope/designer extraction or the full archive.
 
 Next gate: establish a sufficiently broad dated inventory and reproducible joins, then choose one low-dimensional feature based on coverage and meaning before looking at its validation gain. Evaluate on the same covered competitions with a matched baseline, report excluded/missing cases and yearly results, and use the existing nested temporal protocol. Do not infer gain from this audit, tune a similarity score on the reviewed mistakes, or restrict training/evaluation to those mistakes.
+
+## Follow-up clarification
+
+The [selection-process review](21_selection_process_feature_review.md) distinguishes prior firm experience from target-match measures: earlier known renovation/new-build experience and budgets remain valid candidates when the target solution is undecided. It also prioritizes active workload, assigned personnel and review-stage evidence. No new feature has been trained.
