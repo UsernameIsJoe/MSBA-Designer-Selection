@@ -41,3 +41,8 @@ both the corrected reference and a main-effects-only extension. Office scale and
 patterns are intended proxies for hard-to-access capacity/activity. First expand dated
 application staffing coverage and resolve office-versus-firm scope. Never substitute current
 headcount for historical staffing or claim a fitted result from the four-applicant, one-project pilot.
+
+The requested existing-data sensitivity is completed in reports/23_capacity_proxy_results.md.
+It uses current staffing explicitly retrospectively, while activity-only inputs use strictly
+earlier results. Do not present that sensitivity as historical staffing validation or rerun it
+as if untested. No extension was adopted; the dated-staff primary remains coverage-limited.

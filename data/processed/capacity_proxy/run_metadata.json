@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-14",
+  "status": "completed",
+  "staff_status": "RETROSPECTIVE 2026 profiles applied to earlier selections; not deployable historical evidence",
+  "activity_status": "strictly earlier three-year corrected-identity histories",
+  "specs": {
+    "reference": [],
+    "recent_wins": [
+      "recent_wins_log"
+    ],
+    "recent_finals": [
+      "recent_finals_log"
+    ],
+    "size": [
+      "size_mid",
+      "size_large",
+      "size_unknown"
+    ],
+    "wins_size_main": [
+      "recent_wins_log",
+      "size_mid",
+      "size_large",
+      "size_unknown"
+    ],
+    "wins_size_interaction": [
+      "recent_wins_log",
+      "size_mid",
+      "size_large",
+      "size_unknown",
+      "wins_x_mid",
+      "wins_x_large",
+      "wins_x_unknown"
+    ],
+    "finals_size_main": [
+      "recent_finals_log",
+      "size_mid",
+      "size_large",
+      "size_unknown"
+    ],
+    "finals_size_interaction": [
+      "recent_finals_log",
+      "size_mid",
+      "size_large",
+      "size_unknown",
+      "finals_x_mid",
+      "finals_x_large",
+      "finals_x_unknown"
+    ],
+    "both_size_main": [
+      "recent_wins_log",
+      "recent_finals_log",
+      "size_mid",
+      "size_large",
+      "size_unknown"
+    ],
+    "both_size_interaction": [
+      "recent_wins_log",
+      "recent_finals_log",
+      "size_mid",
+      "size_large",
+      "size_unknown",
+      "wins_x_mid",
+      "wins_x_large",
+      "wins_x_unknown",
+      "finals_x_mid",
+      "finals_x_large",
+      "finals_x_unknown"
+    ]
+  },
+  "grid": {
+    "half_lives": [
+      2.0,
+      5.0,
+      10.0
+    ],
+    "taus": [
+      10.0,
+      25.0,
+      50.0
+    ],
+    "ridges": [
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0
+    ],
+    "firm_ridges": [
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ]
+  },
+  "outer_start": 2014,
+  "inner_years": 4,
+  "inputs": {
+    "data/processed/alias_sensitivity/rebuilt_model_frame.csv": "b77ac4bfc27ecaa35a73191777810dcdf33787f2c827621e1aeb1d5c658d63c7",
+    "data/processed/alias_sensitivity/predictions.csv": "0d007c2096041d6a8a228d27eb4649f28ed848dbfb10c35a41e99b7b71d4fbe0",
+    "data/reference/firm_company.csv": "9115e556cea7ba6b579ff8ea51c4552e76d9239460df0890430406002f98be46"
+  },
+  "uncertainty": "paired ranking bootstrap, fixed predictions; simultaneous loss bands over nine challengers; no refitting; not a future-data holdout",
+  "reference_replay_max_error": 7.901457266257239e-12,
+  "rankings": 273,
+  "firms": 76,
+  "numeric_coefficients": {
+    "reference": 5,
+    "recent_wins": 6,
+    "recent_finals": 6,
+    "size": 8,
+    "wins_size_main": 9,
+    "wins_size_interaction": 12,
+    "finals_size_main": 9,
+    "finals_size_interaction": 12,
+    "both_size_main": 10,
+    "both_size_interaction": 16
+  },
+  "penalties": "two independently tuned ridge strengths; no separate interaction penalty"
+}

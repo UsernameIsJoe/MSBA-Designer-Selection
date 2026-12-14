@@ -34,3 +34,7 @@ Expand application discovery across firms, years, and correct/error cases withou
 Produce coverage by year and band, complete-list counts, within-list band contrasts and training-fold support before fitting. One project provides a source feasibility result, not meaningful validation. If temporal folds lack enough complete choice sets or staff-band variation, report that the test remains blocked by coverage rather than manufacturing a loss estimate. Do not silently switch to current staffing to obtain a result.
 
 After coverage passes, run nested walk-forward comparisons, reporting log loss, favorite accuracy, yearly changes and paired uncertainty. Keep the same 2014–2026 and 2019–2026 windows where supported, explicitly reporting any reduced window. The archive has already been used repeatedly for development, so results remain exploratory. No extension has been fitted and no new component adopted as of this report.
+
+## Completed sensitivity follow-up
+
+At the user's request to test the proposed parameters, [Report 23](23_capacity_proxy_results.md) evaluates recent wins/finals and staff-scale interactions. Activity-only inputs are dated; staff-dependent tests explicitly use existing current profiles retrospectively, without relabeling them historical staffing. None improves recent point loss. The primary historical-staff test above remains pending coverage and no new feature is adopted.
