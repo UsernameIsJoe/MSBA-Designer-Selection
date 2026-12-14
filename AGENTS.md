@@ -1,0 +1,34 @@
+# Repository working instructions
+
+## Research status and decisions
+
+The two status tables near the top of README.md are the maintained research decision log:
+- What we currently use
+- What we have tried
+
+Whenever work completes or changes an experiment, benchmark, feature, penalty, model,
+validation method, or reference dataset, update the relevant table rows in the same commit
+as the code, results and report. Include negative and unresolved results. Link the report
+or implementation that supports the decision.
+
+Keep these distinctions explicit:
+- Planned work is not a completed experiment.
+- A challenger is not an adopted reference component.
+- An exploratory point improvement is not established superiority.
+- The research reference is not automatically the legacy pipeline/dashboard deployment.
+- Comparisons using different identity mappings, samples or validation schemes need their
+  own context; do not rank them solely by rounded loss.
+
+When the research reference changes, update its definition, review date, data identity
+version, evaluation window and metrics in README.md. Preserve historical reports as dated
+records; add status links when a planned follow-up is completed.
+
+For a new experiment, document the hypothesis, feature availability, validation, baselines,
+decision and limitations. Use strictly earlier information for prediction inputs. Explicitly
+label any retrospective sensitivity. Outcome-aware error diagnostics are not training inputs.
+
+## Documentation checks
+
+For documentation-only changes, check relative links, table rendering/structure, and the
+reported facts against their supporting files. Do not launch long model runs merely to
+validate prose. Model/code changes still require appropriate numerical and temporal checks.

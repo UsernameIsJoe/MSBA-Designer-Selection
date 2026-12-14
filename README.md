@@ -4,6 +4,87 @@ Research platform for public Designer Selection Panel (DSP) results from the Mas
 
 The platform does not assume favoritism or misconduct. A low predicted probability is an unexpected model outcome, not a finding about the panel.
 
+## Current research status
+
+Last reviewed: **2026-12-14**. The research reference is **corrected M2 + location**:
+a conditional logit with five numeric feature weights and a separate offset for each
+previously seen firm. On the 99 rankings from 2019–2026 it has **0.8892 log loss and
+53/99 correct favorites**. Results are exploratory after repeated development on this archive.
+
+“Adopted” below means used for research comparisons. The main pipeline, stored legacy
+predictions and dashboard still use their earlier specifications. The original-ID reference
+is preserved; corrected inputs and predictions are in `data/processed/alias_sensitivity/`.
+
+### What we currently use
+
+| Adopted component | What it represents / how it is used | Evidence or implementation |
+| --- | --- | --- |
+| Log prior wins | log(1 + earlier rank-1 count) | [M0–M2 definitions](reports/11_walk_forward_models.md) |
+| Log prior finalist appearances | log(1 + earlier appearances in the modeled ranked lists) | [M0–M2 definitions](reports/11_walk_forward_models.md) |
+| Log prior same-grade wins | log(1 + earlier wins in the stored school category); unclassified types receive no grade-win credit | [M2 extensions](reports/13_m2_budget_location.md) |
+| Recency-decayed wins | Earlier wins weighted by age; half-life selected inside inner validation | [M0–M2 definitions](reports/11_walk_forward_models.md) |
+| Nearby wins | Earlier wins weighted by town-point distance; distance scale selected inside inner validation | [Budget/location study](reports/12_budget_location.md), [contribution study](reports/18_contribution_audit.md) |
+| Firm effects | One ridge-pooled offset per firm observed in the training years; unseen firms receive zero | [M2 extensions](reports/13_m2_budget_location.md) |
+| Two ridge penalties | Separate tuned strengths for the five numeric weights and the firm offsets | [M2 extensions](reports/13_m2_budget_location.md) |
+| Corrected firm identities | Eight documented spelling/suffix pairs pooled; histories rebuilt from source tables; joint teams and ambiguous pairs kept separate | [Identity sensitivity](reports/17_alias_sensitivity.md); adopted for identity consistency, with no resolved performance gain |
+| Within-list softmax | Convert scores to probabilities summing to one across the published finalists | [Choice-model implementation](src/msba_dsp/models/walk_forward.py) |
+| Temporal validation and training-only scaling | Nested walk-forward; train before each test year, tune on earlier folds; no same-day history updates | [Validation and diagnostics](reports/16_model_diagnostics.md) |
+
+### What we have tried
+
+These are experiment decisions, not an automatic ranking by rounded loss. Identity mappings,
+feature scales and validation settings differ between some studies; use each linked report
+for its matched comparisons. No unresolved point gain alone promotes a model.
+
+| Experiment / candidate | Finding | Current decision | Report |
+| --- | --- | --- | --- |
+| Equal chance, prior-win and same-grade baselines; shrunk win rate | Reference forecasts for judging added value | Keep as benchmarks | [11](reports/11_walk_forward_models.md), [16](reports/16_model_diagnostics.md) |
+| Original conditional-logit and penalized firm-effect specifications, refit yearly | Historical specifications compared with newer regularized models | Historical benchmarks; legacy pipeline remains separate | [11](reports/11_walk_forward_models.md) |
+| M0: prior wins only | Competitive simple regularized model | Benchmark | [11](reports/11_walk_forward_models.md) |
+| M1: wins, finalist appearances, grade wins and recency | Predictive history signal; gains over simpler alternatives unresolved | Comparison model | [11](reports/11_walk_forward_models.md) |
+| M2: M1 plus firm effects | Strong recent point estimate | Foundation of research reference | [11](reports/11_walk_forward_models.md), [13](reports/13_m2_budget_location.md) |
+| Budget similarity, added to M0 or M2 | No resolved additional benefit; target budgets are retrospective | Excluded from current reference | [12](reports/12_budget_location.md), [13](reports/13_m2_budget_location.md) |
+| Nearby wins, added to M0 or M2 | Most promising geographic addition; largest adverse point effect when removed from corrected full model | Included | [12](reports/12_budget_location.md), [13](reports/13_m2_budget_location.md), [18](reports/18_contribution_audit.md) |
+| Same-district finalist experience | Small, unresolved point gain on original IDs | Challenger, not adopted | [15](reports/15_finalist_patterns.md) |
+| Recent finalist-to-win conversion | No clear improvement | Excluded | [15](reports/15_finalist_patterns.md) |
+| Win-spacing variability | Small, unresolved point gain | Excluded | [15](reports/15_finalist_patterns.md) |
+| Nearby same-grade wins | No clear improvement | Excluded | [15](reports/15_finalist_patterns.md) |
+| Finalist gap variability, recency, clustering and cluster-to-selection time | Tested timing block did not improve point loss | Excluded | [15](reports/15_finalist_patterns.md) |
+| All proposed history/timing additions together | No improvement over reference | Excluded | [15](reports/15_finalist_patterns.md) |
+| Stronger shrinkage for added features (3 × baseline feature ridge) | Used in the history/timing tests; did not establish a superior extended model | Experimental setting only; current reference retains its two tuned ridge strengths | [15](reports/15_finalist_patterns.md) |
+| Small 4/8-unit listwise MLP plus firm effects | No improvement over regression or its input-matched linear control in the quick test | Excluded | [14](reports/14_mlp_benchmark.md) |
+| Documented firm-name pooling, fixed settings and independently retuned | Repairs histories; recent loss 0.892 → 0.889, favorites 52 → 53/99; gain unresolved and longer-window loss slightly worse | Corrected identities adopted for research; original reference preserved | [17](reports/17_alias_sensitivity.md) |
+| Three model levels: wins + location; full history without firm effects; full model | Corrected recent loss 0.894 / 0.890 / 0.889; correct favorites 47 / 49 / 53 | Full reference retained; no clearly superior simpler alternative | [18](reports/18_contribution_audit.md) |
+| Individual removal of each of the five numeric features | No removal has a clear adjusted loss advantage; remaining history features can substitute for one another | Retain current feature set pending stronger evidence | [18](reports/18_contribution_audit.md) |
+| Accuracy, Brier, calibration and annual-stability diagnostics | Historical edge over chance; average confidence broadly consistent with accuracy; small calibration cohorts | Ongoing evaluation protocol, not additional inputs | [16](reports/16_model_diagnostics.md) |
+| Close/confident/shared-error and score-contribution analysis | 43/46 recent errors shared across three model levels; 31 actual winners rank second | Guides the next data investigation; no new model promoted | [19](reports/19_error_audit.md) |
+
+Legacy gradient boosting and Plackett–Luce ratings remain documented under
+[Legacy pipeline models](#legacy-pipeline-models). They were not rerun as part of the
+December MLP and corrected-identity experiments.
+
+### Planned investigation: dated project–firm fit
+
+Next, assess whether contemporaneous project briefs and earlier project records can
+measure how each firm's experience matches the target project's requirements. Candidate
+dimensions include renovation/occupied-site constraints, project scale, and specialized
+educational facilities. Every target requirement and prior experience claim needs a source
+and a date establishing availability before selection. Later schematic scope and present-day
+portfolio descriptions do not, by themselves, establish what was known then.
+
+This is **planned, not collected or tested**. A small error/correct-control audit should first
+establish source coverage and a reproducible definition. Any promising feature must then be
+built across the evaluation sample and tested through the existing temporal protocol.
+
+### Keeping these tables current
+
+These two tables are the research decision log. Every completed experiment, adoption,
+rejection, new benchmark or reference-data change must update them **in the same commit**
+as its report/results. Record the evidence link and uncertainty, distinguish proposed work
+from tested work, and keep research-reference changes separate from pipeline/dashboard
+deployment. Update the review date and reference metrics when the reference changes.
+Repository instructions in [AGENTS.md](AGENTS.md) repeat this requirement for future work.
+
 ## What is estimated
 
 The question that this archive can answer is: **given the firms the DSP published as finalists or as a ranked set, which firm was placed first?**
@@ -117,7 +198,7 @@ clear adjusted advantage, so the predeclared gate proceeds to [error analysis](r
 Of 46 recent errors, 43 are shared by all three levels; 31 actual winners rank second.
 Run `python scripts/build_contribution_audit.py`, then `python scripts/build_error_audit.py`.
 
-## Models
+## Legacy pipeline models
 
 | Model | Role |
 | --- | --- |
@@ -127,7 +208,7 @@ Run `python scripts/build_contribution_audit.py`, then `python scripts/build_err
 | Choice-set-normalized gradient boosting | Nonlinear check. Importance is not causal. |
 | Plackett-Luce rating | Historical selection strength when firms meet. Walk-forward ratings use only earlier years. |
 
-Out-of-sample scores for 2019 onward are fit on competitions through 2018. The project does not use a random split across time. Top-choice accuracy requires a unique favorite, so an equal-probability baseline scores zero on that metric. Log loss is the measure that compares it with the other models.
+The following validation and metric conventions describe the legacy pipeline. Its out-of-sample scores for 2019 onward are fit on competitions through 2018. The project does not use a random split across time. Top-choice accuracy requires a unique favorite, so an equal-probability baseline scores zero on that metric. Log loss is the measure that compares it with the other models.
 
 Project-level facts such as year or grade do not, by themselves, choose a winner. They enter only through interactions with a firm attribute.
 
