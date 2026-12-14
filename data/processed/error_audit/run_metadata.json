@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-14",
+  "close_margin": 0.1,
+  "high_confidence": 0.6,
+  "gate_passed": true,
+  "largest_probability_replay_error": 7.901457266257239e-12,
+  "replay_tolerance": 1e-07,
+  "contrast_definition": "standardized feature contribution to log odds of favorite versus actual winner; firm difference is residual",
+  "inputs": {
+    "data/processed/contribution_audit/decision_gate.json": "93943dbbaafcc124dcd17d92438060f3438d38b37821456131817306b4c771b1",
+    "data/processed/contribution_audit/predictions.csv": "be374eef03d438a6ce967501579f8bc467a826777125958e77a02cbb16939f3f",
+    "data/processed/alias_sensitivity/rebuilt_model_frame.csv": "b77ac4bfc27ecaa35a73191777810dcdf33787f2c827621e1aeb1d5c658d63c7",
+    "data/processed/alias_sensitivity/chosen_hyperparameters.csv": "4e9b0e281ab2d06ec9cc67853732eb6e1b8f2947a4839b547b76f4cb0212cdc7"
+  },
+  "post_outcome_descriptive": true,
+  "additional_model_tuning": false
+}

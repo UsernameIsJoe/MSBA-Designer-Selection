@@ -1,0 +1,5 @@
+{
+  "proceed_to_error_analysis": true,
+  "clear_complexity_warnings": [],
+  "rule": "Stop for discussion only if a simpler variant has positive simultaneous 95% loss-gain lower bound on the recent window and nonnegative gain over the full window; otherwise proceed."
+}

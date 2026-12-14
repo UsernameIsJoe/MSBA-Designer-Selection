@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "reference": "corrected M2 + location, retuned",
+  "features": [
+    "log_wins",
+    "log_finals",
+    "log_grade_wins",
+    "decayed_wins",
+    "nearby_wins"
+  ],
+  "variants": [
+    "simple",
+    "no_firm_effects",
+    "without_log_wins",
+    "without_log_finals",
+    "without_log_grade_wins",
+    "without_decayed_wins",
+    "without_nearby_wins"
+  ],
+  "outer_start": 2014,
+  "inner_years": 4,
+  "seed": 20261020,
+  "bootstrap_draws": 2000,
+  "inputs": {
+    "data/processed/alias_sensitivity/rebuilt_model_frame.csv": "b77ac4bfc27ecaa35a73191777810dcdf33787f2c827621e1aeb1d5c658d63c7",
+    "data/processed/alias_sensitivity/predictions.csv": "0d007c2096041d6a8a228d27eb4649f28ed848dbfb10c35a41e99b7b71d4fbe0",
+    "data/processed/alias_sensitivity/run_metadata.json": "aba16c7d544e209319cacf94b8f4d6da9033ca0b839c136beabef40d8114d5d0"
+  },
+  "decision_rule": "Stop for discussion only if a simpler variant has positive simultaneous 95% loss-gain lower bound on the recent window and nonnegative gain over the full window; otherwise proceed."
+}

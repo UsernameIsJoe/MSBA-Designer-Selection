@@ -109,6 +109,14 @@ favorites from 52/99 to 53/99, but the gain interval includes zero and the longe
 loss is slightly worse. Corrected data and results are separate from the frozen reference.
 Run `python scripts/build_alias_sensitivity.py`.
 
+## Contributions and error analysis (December 2026)
+
+[Contribution study](reports/18_contribution_audit.md) compares three model levels and
+five individual feature removals on corrected identities. No simpler variant shows a
+clear adjusted advantage, so the predeclared gate proceeds to [error analysis](reports/19_error_audit.md).
+Of 46 recent errors, 43 are shared by all three levels; 31 actual winners rank second.
+Run `python scripts/build_contribution_audit.py`, then `python scripts/build_error_audit.py`.
+
 ## Models
 
 | Model | Role |
@@ -138,6 +146,8 @@ Project-level facts such as year or grade do not, by themselves, choose a winner
 - `reports/07_local_contrasts.md` — district incumbents, the 2025–2026 cost band, and the near-duplicate spelling recount.
 - `reports/08_arrowstreet.md` — Arrowstreet’s rank-1 results against the seats it held, and against firms with a similar number of lists.
 - `reports/09_price_calibration.md` — a within-list price from earlier rank-1 counts, its calibration, and a walk-forward exponent.
+- `reports/19_error_audit.md` — gated close/confident/shared-error investigation and score contrasts.
+- `reports/18_contribution_audit.md` — corrected-data model levels, individual ablations and the analysis decision gate.
 - `reports/17_alias_sensitivity.md` — documented name pooling with rebuilt histories, fixed-setting and retuned comparisons.
 - `reports/16_model_diagnostics.md` — frozen-model accuracy, calibration, stability, error audit and selected follow-up experiment.
 - `reports/15_finalist_patterns.md` — four history additions and finalist timing, with paired uncertainty and stronger shrinkage for new terms.
