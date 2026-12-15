@@ -1,0 +1,695 @@
+{
+  "review_date": "2026-12-15",
+  "purpose": "Purposive feasibility coding; not model inputs or a predictive experiment",
+  "model_ready": false,
+  "evidence": [
+    {
+      "doc_id": "rfs_80911dc2b457",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 40000000,
+        "max": 85000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_80911dc2b457.txt",
+      "text_sha256": "b7979fd45c9902e8812f56cdb6478cc61bda1803afb26300ea7426080f81166b",
+      "line_start": 33,
+      "line_end": 35,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_80911dc2b457",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": 325,
+          "max": 325,
+          "label": "K–5 standalone"
+        },
+        {
+          "min": 640,
+          "max": 640,
+          "label": "K–5 consolidated with Pine Glen"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_80911dc2b457.txt",
+      "text_sha256": "b7979fd45c9902e8812f56cdb6478cc61bda1803afb26300ea7426080f81166b",
+      "line_start": 81,
+      "line_end": 87,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_80911dc2b457",
+      "field": "consolidation",
+      "value": "Standalone and consolidated alternatives",
+      "status": "study_alternative",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_80911dc2b457.txt",
+      "text_sha256": "b7979fd45c9902e8812f56cdb6478cc61bda1803afb26300ea7426080f81166b",
+      "line_start": 81,
+      "line_end": 87,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_80911dc2b457",
+      "field": "energy",
+      "value": "Climate and Stretch Code anticipation",
+      "status": "aspiration",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_80911dc2b457.txt",
+      "text_sha256": "b7979fd45c9902e8812f56cdb6478cc61bda1803afb26300ea7426080f81166b",
+      "line_start": 167,
+      "line_end": 168,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_80911dc2b457",
+      "field": "occupancy",
+      "value": "Generic milestone/swing-space examples; no explicit occupied-construction commitment",
+      "status": "generic_only",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_80911dc2b457.txt",
+      "text_sha256": "b7979fd45c9902e8812f56cdb6478cc61bda1803afb26300ea7426080f81166b",
+      "line_start": 146,
+      "line_end": 148,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_92eefa3d347c",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 45000000,
+        "max": 94000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_92eefa3d347c.txt",
+      "text_sha256": "78baa6e63da841662ec4dd7ca55fc808e32b0f84e0dd08133a8d5cd68d4538ce",
+      "line_start": 27,
+      "line_end": 29,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_92eefa3d347c",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": 610,
+          "max": 610,
+          "label": "K–5 design enrollment"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_92eefa3d347c.txt",
+      "text_sha256": "78baa6e63da841662ec4dd7ca55fc808e32b0f84e0dd08133a8d5cd68d4538ce",
+      "line_start": 71,
+      "line_end": 77,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_92eefa3d347c",
+      "field": "special_program",
+      "value": "K–2 behavior and school-wide ABA inclusion programs",
+      "status": "existing_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_92eefa3d347c.txt",
+      "text_sha256": "78baa6e63da841662ec4dd7ca55fc808e32b0f84e0dd08133a8d5cd68d4538ce",
+      "line_start": 90,
+      "line_end": 92,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_92eefa3d347c",
+      "field": "site",
+      "value": "Wetlands; likely EIR/permitting; alternate sites under study",
+      "status": "specific_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_92eefa3d347c.txt",
+      "text_sha256": "78baa6e63da841662ec4dd7ca55fc808e32b0f84e0dd08133a8d5cd68d4538ce",
+      "line_start": 132,
+      "line_end": 134,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_92eefa3d347c",
+      "field": "occupancy",
+      "value": "Generic milestone/swing-space examples",
+      "status": "generic_only",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_92eefa3d347c.txt",
+      "text_sha256": "78baa6e63da841662ec4dd7ca55fc808e32b0f84e0dd08133a8d5cd68d4538ce",
+      "line_start": 165,
+      "line_end": 171,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 60000000,
+        "max": 80000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 32,
+      "line_end": 34,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": null,
+          "max": 380,
+          "label": "K–5 design maximum"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 102,
+      "line_end": 104,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "special_program",
+      "value": "Citywide learning center and CARES programs",
+      "status": "existing_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 98,
+      "line_end": 101,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "site",
+      "value": "Peninsula with one access road; existing emergency shelter",
+      "status": "specific_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 119,
+      "line_end": 120,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "energy",
+      "value": "Assess feasibility of zero net energy",
+      "status": "study_objective",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 180,
+      "line_end": 186,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_421ed18a47fb",
+      "field": "procurement",
+      "value": "CM-at-Risk listed in project objectives; not proof of final award route",
+      "status": "listed_objective",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_421ed18a47fb.txt",
+      "text_sha256": "085285feab92e167446973b2c7f877d77f0f836f7886235dc9a3104bd6329a06",
+      "line_start": 187,
+      "line_end": 188,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_e7e00fea9580",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 60000000,
+        "max": 100000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_e7e00fea9580.txt",
+      "text_sha256": "3b557db7c438832466594eaf3b5f968b12238b7655b8e8a5e18e3b0f9458a8d6",
+      "line_start": 31,
+      "line_end": 33,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_e7e00fea9580",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": null,
+          "max": 455,
+          "label": "K–5 design maximum; do not add district Pre-K projection"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_e7e00fea9580.txt",
+      "text_sha256": "3b557db7c438832466594eaf3b5f968b12238b7655b8e8a5e18e3b0f9458a8d6",
+      "line_start": 117,
+      "line_end": 120,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_e7e00fea9580",
+      "field": "special_program",
+      "value": "District-wide elementary space and long-term Pre-K solution",
+      "status": "study_objective",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_e7e00fea9580.txt",
+      "text_sha256": "3b557db7c438832466594eaf3b5f968b12238b7655b8e8a5e18e3b0f9458a8d6",
+      "line_start": 156,
+      "line_end": 162,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_e7e00fea9580",
+      "field": "energy",
+      "value": "Net-zero ready or fully net-zero if site allows; carbon-neutral design consideration",
+      "status": "conditional_goal",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_e7e00fea9580.txt",
+      "text_sha256": "3b557db7c438832466594eaf3b5f968b12238b7655b8e8a5e18e3b0f9458a8d6",
+      "line_start": 169,
+      "line_end": 177,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_e7e00fea9580",
+      "field": "budget_version_conflict",
+      "value": "Collected RFS says $60–100m; earlier source audit recorded $62.5–125m from another source. Issued version/addenda unresolved.",
+      "status": "review_required",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_e7e00fea9580.txt",
+      "text_sha256": "3b557db7c438832466594eaf3b5f968b12238b7655b8e8a5e18e3b0f9458a8d6",
+      "line_start": 31,
+      "line_end": 33,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_4ed7eb3dd781",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 40000000,
+        "max": 240000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_4ed7eb3dd781.txt",
+      "text_sha256": "a56f6095daf6c5144330b6aa86a10bf0c1ea30622f6efe9607a7fae4422ff717",
+      "line_start": 24,
+      "line_end": 26,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_4ed7eb3dd781",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": 1400,
+          "max": 1400,
+          "label": "Grades 9–12 current program configuration"
+        },
+        {
+          "min": 1645,
+          "max": 1645,
+          "label": "Grades 9–12 proposed Chapter 74 expansion"
+        },
+        {
+          "min": 1400,
+          "max": 1645,
+          "label": "Grades 9–12 Chapter 74 expansion alternative"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_4ed7eb3dd781.txt",
+      "text_sha256": "a56f6095daf6c5144330b6aa86a10bf0c1ea30622f6efe9607a7fae4422ff717",
+      "line_start": 153,
+      "line_end": 170,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_4ed7eb3dd781",
+      "field": "special_program",
+      "value": "Chapter 74 vocational program expansion alternatives",
+      "status": "study_alternative",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_4ed7eb3dd781.txt",
+      "text_sha256": "a56f6095daf6c5144330b6aa86a10bf0c1ea30622f6efe9607a7fae4422ff717",
+      "line_start": 153,
+      "line_end": 170,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_4ed7eb3dd781",
+      "field": "site",
+      "value": "Shop ventilation and separation of programs serving public",
+      "status": "specific_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_4ed7eb3dd781.txt",
+      "text_sha256": "a56f6095daf6c5144330b6aa86a10bf0c1ea30622f6efe9607a7fae4422ff717",
+      "line_start": 223,
+      "line_end": 229,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_4ed7eb3dd781",
+      "field": "occupancy",
+      "value": "Generic milestone/swing-space examples",
+      "status": "generic_only",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_4ed7eb3dd781.txt",
+      "text_sha256": "a56f6095daf6c5144330b6aa86a10bf0c1ea30622f6efe9607a7fae4422ff717",
+      "line_start": 263,
+      "line_end": 267,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 200000000,
+        "max": 600000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 22,
+      "line_end": 24,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": null,
+          "max": 1395,
+          "label": "Grades 9–12 design maximum; Pre-K and therapeutic program additional options"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 154,
+      "line_end": 159,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "consolidation",
+      "value": "Integrate academic/vocational high school; district-wide Pre-K",
+      "status": "study_objective",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 175,
+      "line_end": 180,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "special_program",
+      "value": "Pre-K and Curtis-Tufts therapeutic high school options, not approved combined enrollment",
+      "status": "optional_scope",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 154,
+      "line_end": 159,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "energy",
+      "value": "LEED/WELL and zero-net-energy analysis",
+      "status": "study_objective",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 179,
+      "line_end": 180,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "occupancy",
+      "value": "Assume school remains in session onsite; phased construction and possible swing space",
+      "status": "explicit_requirement",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 193,
+      "line_end": 200,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_c9c33742ffa2",
+      "field": "procurement",
+      "value": "Evaluate CM-at-Risk and recommend",
+      "status": "evaluation_only",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_c9c33742ffa2.txt",
+      "text_sha256": "50f86bec71872e3882360ef70262d922d5912b24bd78c40d70f95eaf5fdb311c",
+      "line_start": 183,
+      "line_end": 183,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_3ee0db134d3c",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 175000000,
+        "max": 215000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_3ee0db134d3c.txt",
+      "text_sha256": "0dd5059e859a0fb38cb7d89c2c8663c0d1edfa20e0b2d6a034689d82dcbf0b55",
+      "line_start": 31,
+      "line_end": 33,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_3ee0db134d3c",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": 690,
+          "max": 690,
+          "label": "RFS labels CURRENT K–8 plus Pre-K; not certified future capacity"
+        },
+        {
+          "min": 925,
+          "max": 925,
+          "label": "Proposed combined Winter Hill/Brown K–8 plus Pre-K"
+        }
+      ],
+      "status": "ambiguous_current_label",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_3ee0db134d3c.txt",
+      "text_sha256": "0dd5059e859a0fb38cb7d89c2c8663c0d1edfa20e0b2d6a034689d82dcbf0b55",
+      "line_start": 131,
+      "line_end": 142,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_3ee0db134d3c",
+      "field": "consolidation",
+      "value": "WHCIS-only and combined Brown scenarios; Article 97 implications specific to scenario 04",
+      "status": "study_alternative",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_3ee0db134d3c.txt",
+      "text_sha256": "0dd5059e859a0fb38cb7d89c2c8663c0d1edfa20e0b2d6a034689d82dcbf0b55",
+      "line_start": 163,
+      "line_end": 178,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_3ee0db134d3c",
+      "field": "occupancy",
+      "value": "WHCIS closed; students temporarily at Edgerly; does not settle all construction logistics",
+      "status": "already_relocated",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_3ee0db134d3c.txt",
+      "text_sha256": "0dd5059e859a0fb38cb7d89c2c8663c0d1edfa20e0b2d6a034689d82dcbf0b55",
+      "line_start": 123,
+      "line_end": 125,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_b96200c213ea",
+      "field": "construction_budget_usd",
+      "value": {
+        "min": 400000000,
+        "max": 525000000
+      },
+      "status": "potential_project_range",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_b96200c213ea.txt",
+      "text_sha256": "4fc324f4fa620334461263a892e1482c80efe0d10ce093cb9a72ae85c7612cc8",
+      "line_start": 34,
+      "line_end": 36,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_b96200c213ea",
+      "field": "enrollment_scenarios",
+      "value": [
+        {
+          "min": 1400,
+          "max": 1400,
+          "label": "Grades 9–12 standalone"
+        },
+        {
+          "min": 2125,
+          "max": 2125,
+          "label": "Grades 7–12 consolidated with middle school"
+        }
+      ],
+      "status": "design_alternatives",
+      "evidence_medium": "pdf_visual",
+      "text_path": "data/reference/rfs/core/rfs_b96200c213ea.txt",
+      "text_sha256": "4fc324f4fa620334461263a892e1482c80efe0d10ce093cb9a72ae85c7612cc8",
+      "line_start": 96,
+      "line_end": 105,
+      "pdf_path": "data/reference/rfs/core/rfs_b96200c213ea.pdf",
+      "pdf_sha256": "99f5fce75c25d3bc6ac44fa99c433406e6d9b6c4fbf1bdc81af9665f3f9a3aa5",
+      "pdf_pages_1based": [
+        2,
+        3
+      ]
+    },
+    {
+      "doc_id": "rfs_b96200c213ea",
+      "field": "consolidation",
+      "value": "High school only or high/middle consolidation",
+      "status": "study_alternative",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_b96200c213ea.txt",
+      "text_sha256": "4fc324f4fa620334461263a892e1482c80efe0d10ce093cb9a72ae85c7612cc8",
+      "line_start": 96,
+      "line_end": 105,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_b96200c213ea",
+      "field": "site",
+      "value": "Background says no known site impacts; goals discuss groundwater/ledge/topography",
+      "status": "specific_context_with_internal_tension",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_b96200c213ea.txt",
+      "text_sha256": "4fc324f4fa620334461263a892e1482c80efe0d10ce093cb9a72ae85c7612cc8",
+      "line_start": 93,
+      "line_end": 95,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    },
+    {
+      "doc_id": "rfs_b96200c213ea",
+      "field": "site",
+      "value": "Project goals identify topography, groundwater and ledge; retain tension with background statement",
+      "status": "specific_context",
+      "evidence_medium": "text",
+      "text_path": "data/reference/rfs/core/rfs_b96200c213ea.txt",
+      "text_sha256": "4fc324f4fa620334461263a892e1482c80efe0d10ce093cb9a72ae85c7612cc8",
+      "line_start": 144,
+      "line_end": 147,
+      "pdf_path": null,
+      "pdf_sha256": null,
+      "pdf_pages_1based": null
+    }
+  ]
+}

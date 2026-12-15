@@ -1,0 +1,9 @@
+doc_id,project,selection_id,selection_date,version_status,join_status,candidate_rows,with_prior_projects,with_enrollment,with_area,with_construction_cost,all_candidates_have_enrollment,all_candidates_have_cost,model_ready
+rfs_80911dc2b457,Fox Hill,s_2023-01-31-p-burlington-fox-hill-elementary-school-2023-final,2023-01-31,draft/review/placeholder flag; not cleared for modeling,provisional catalog join,2,2,2,2,2,True,True,False
+rfs_92eefa3d347c,Fall Brook,s_2023-10-17-p-leominster-fall-brook-elementary-school-2023-final,2023-10-17,issue_version_unverified,provisional catalog join,4,3,2,2,2,False,False,False
+rfs_421ed18a47fb,Squantum,s_2023-04-25-p-quincy-squantum-elementary-school-2023-final,2023-04-25,filename_final_flag,provisional catalog join,2,2,2,2,2,True,True,False
+rfs_e7e00fea9580,Killam,s_2023-11-21-p-reading-j-warren-killam-elementary-school-2023-final,2023-11-21,filename_final_flag,provisional catalog join,3,3,2,2,2,False,False,False
+rfs_4ed7eb3dd781,Diman,s_2020-02-25-p-fall-river-diman-regional-vocational-technical-high-school-2020-final,2020-02-25,filename_final_flag,provisional catalog join,2,0,0,0,0,False,False,False
+rfs_c9c33742ffa2,Medford,s_2025-10-07-p-medford-medford-hs-2025-chart-final-ranking,2025-10-07,issue_version_unverified,provisional catalog join,3,3,3,3,3,True,True,False
+rfs_3ee0db134d3c,Winter Hill,s_2025-09-25-p-somerville-winter-hill-innovation-school-2025-chart-final-ranking,2025-09-25,filename_final_flag,provisional catalog join,3,1,1,1,1,False,False,False
+rfs_b96200c213ea,Burncoat,s_2026-04-07-p-worcester-burncoat-senior-hs-2026-chart-final-ranking,2026-04-07,issue_version_unverified,provisional catalog join,3,3,3,3,3,True,True,False

@@ -68,3 +68,5 @@ The next step is issued-version/addenda verification and consistent target-requi
 | Shrewsbury: Shrewsbury High School | 2026-05-27 | Issue/version unverified | [Text](../data/reference/rfs/core/rfs_0e752f6ff460.txt) | [PDF](https://www.shrewsburyma.gov/DocumentCenter/View/20970) |
 
 Validation: both ZIP archives pass CRC checks and contain 40 PDFs each; original source hashes are checked before packaging. All 40 tracked reading-text hashes and dated provisional links pass integrity checks. Full repository suite: **108 passed**. The collection scripts require the optional `research` dependencies for PyMuPDF.
+
+Follow-up: [Report 26](26_rfs_coding_pilot.md) codes eight existing RFSs and audits paired firm-history coverage. Downloads are paused as of December 15, 2026.
