@@ -10,3 +10,6 @@ venv/
 .ruff_cache/
 dist/
 build/
+
+# PDF reading copies are delivered as archives; tracked text/metadata reproduce the collection.
+data/reference/rfs/core/*.pdf

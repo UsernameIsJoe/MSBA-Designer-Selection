@@ -56,3 +56,12 @@ verified publication timing. Preserve full choice sets, project IDs, field prove
 Future forecasts live in data/prospective. Never overwrite frozen probabilities or backdate
 a forecast. Record subsequent sourced outcomes separately in outcomes.csv; do not count
 already-known outcomes as prospective predictions. This workflow is not automatically scheduled.
+
+## RFS collection
+
+Report 25 and data/processed/rfs/catalog.csv record the first broad RFS collection. Use
+that catalog and case_coverage.csv before repeating discovery. Preserve source hashes,
+heading dates, issue/version flags and original page ranges. Search query-case hints are
+not accepted joins. None is model-ready until issued versions, addenda and availability
+are checked. Full originals/readable PDFs were delivered separately; text is tracked in
+data/reference/rfs/core. Restore source bytes with scripts/restore_rfs_originals.py.

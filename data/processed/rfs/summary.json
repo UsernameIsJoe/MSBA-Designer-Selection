@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-15",
+  "searched_case_labels": 272,
+  "evaluation_cases": 273,
+  "source_attempts": 104,
+  "downloaded_urls": 50,
+  "unique_saved_source_hashes": 42,
+  "catalog_documents": 40,
+  "categories": {
+    "designer_rfs": 27,
+    "designer_addendum": 9,
+    "designer_notice": 4
+  },
+  "projects": 32,
+  "cases_with_rfs": 24,
+  "recent_cases_with_rfs": 22,
+  "status_counts": {
+    "not_obtained": 243,
+    "rfs_found_version_unverified": 24,
+    "addendum_or_notice_only": 5,
+    "malformed_case_label_needs_review": 1
+  },
+  "source_access_counts": {
+    "downloaded": 50,
+    "access_failed": 22,
+    "inspected_not_saved": 18,
+    "html_index": 10,
+    "excluded_secondary_aggregator": 4
+  },
+  "originals_bytes": 118000734,
+  "core_bytes": 22349557,
+  "model_ready_documents": 0
+}
