@@ -1,6 +1,6 @@
 # MSBA project memory and execution checkpoint
 
-Last updated: 2026-12-27 (America/New_York; date precision).
+Last updated: 2026-12-28T02:02:00-05:00.
 Update THIS document in place. Do not create daily/date-named checkpoint documents or an accumulating journal. Git history preserves earlier versions.
 
 ## Authority and recovery status
@@ -88,3 +88,18 @@ After two unsuccessful corrections OR two sessions without substantive progress,
 
 Full alternatives retained; corrected and joint identities preserved. Source dates/actual issued rounds/addenda and forecast availability verified; panel knowledge differs from public access. Unknown not zero. Prime/consultant/person roles, completed/estimated/ongoing stages and scope separated. Equal extraction effort plus second pass. Require comparable within-list contrasts and learnable earlier/later temporal support; ten cases does not itself clear gate.
 Use nested temporal validation/training-only preprocessing and matched cases/reference or explicitly documented fixed scoring; never compare subset challenger loss with whole99-case average. Predeclare one hypothesis and required control/benchmark, gain and precision goals; primary paired competition-level log loss, tie-aware favorites, Brier/calibration and limited uncertainty/dependence checks. Report all fixed challengers/failures, no rescue tuning. Preserve frozen forecasts and outcomes separately. Model execution is authorized once gates pass; adoption/deployment is not automatic.
+
+## Fresh-session recovery verification — current state
+Last updated: 2026-12-28T02:02:00-05:00 (checkpoint text time; not runtime guarantee).
+Remote master at session start: 25acfe81205fe10c18a35f0e00db3277abc4e389. Read AGENTS.md, README and this memory remotely; PROJECT_PLAN.md absent (404). No original Reports27–34 recovered.
+New method tested: official numeric DocumentCenter URLs without stale descriptive slug work; stale JCJ slug returned404. Downloaded all three originals and Somerville bytes independently in memory without former scratch:
+| Source | Working URL | Bytes | SHA256 |
+|---|---|---:|---|
+| DiNisco | https://www.amherstma.gov/DocumentCenter/View/57893 | 6941994 | 9857441fdc073abb78bf85f3819569c9f8dd720b66829a8c3df0ac997d10e3c3 |
+| JCJ | https://www.amherstma.gov/DocumentCenter/View/57894 | 5055702 | 375a312c55b56b1b44cfc694cd5f934d890ee8a013ca01b83cff22730c6203e9 |
+| LPA | https://www.amherstma.gov/DocumentCenter/View/57897 | 5194330 | 04dcaab4ecd15efe95643d7325c543fbf07b1a81eb0cd9a1b761f65f1744faad |
+| Somerville | https://s3.amazonaws.com/somervillema-live/s3fs-public/2025-08/school-building-20250818-presentation.pdf | 15971498 | 0e78e2fc97642999b06fa9f9db79795594c08d7e2bc61a79a4074d3b90ea8d05 |
+All four hashes match December21 recorded manifest values; originals newly retrieved, historical manifest files still missing. Bytes were not remotely archived; reproducibility depends on official endpoints. This is an explicit source inventory reconstruction.
+New actual PDF reads: DiNisco17, JCJ24, LPA23 via pdftotext stdin/stdout.
+New provisional personal links: Cooper resume names Brightwood-Lincoln as current assignment and Hurld Wyman as relevant experience; exact past-project role for Hurld Wyman unspecified. Brightwood narrative says awaits completion, so its2021 date alone is not actual completion evidence. Caritano explicitly current Senior PM for Manchester Memorial (Construction); resume also says successfully worked to complete it, an internal wording conflict to retain rather than override explicit current stage. Caruso explicitly team member on Briggs and Lincoln Street, NOT established PM for those projects; PM for South High, currently closeout. These are document claims, not independent performance verification.
+Next: reconstruct living plan from preserved approved snapshot; restore source/codebook inventory and 15-row second-pass table with provenance; visually verify ambiguous columns. Jan3 pilot not passed. Dec29 checkpoint partially satisfied: remote memory read in a fresh run and four exact input byte hashes recovered; separate current plan and durable raw-byte preservation still outstanding. No deadline missed as of Dec28. Agent owns correction, due Dec29: save current plan, exact source inventory and recoverable inputs, then read back from a fresh session. No model fitted or reference change.
