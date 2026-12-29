@@ -1,6 +1,6 @@
 # MSBA project memory and execution checkpoint
 
-Last updated: 2026-12-28T02:02:00-05:00.
+Last updated: 2026-12-29T02:00:00-05:00.
 Update THIS document in place. Do not create daily/date-named checkpoint documents or an accumulating journal. Git history preserves earlier versions.
 
 ## Authority and recovery status
@@ -76,7 +76,7 @@ Recover source bytes and manifests or explicitly reconstruct their provenance; e
 | 2027-01-24 | Execute eligible experiment, save reproducible predictions/checks/uncertainty; if gated, complete stop decision and substantive alternative feasibility assessment, explicitly marking experiment unmet |
 | 2027-01-31 | Verified durable workflow, corrected pilot/ten-case inventory, matched experiment if eligible, retain/reject decision and next study; no improvement guarantee, documentation alone is not experiment completion |
 
-Current acceptance state: recovery checkpoint being established; fresh-run recovery NOT demonstrated. Later milestones not passed.
+Current acceptance state: Dec29 minimum recovery acceptance demonstrated: living remote checkpoint independently read Dec28 and Dec29, current reconstructed plan remotely saved/read back Dec29, all four input byte hashes recovered fresh without former scratch. Original Reports27–34/codebook/tables/manifests remain missing. Raw PDFs not remotely archived; official endpoint dependency remains an explicit durability limitation. Jan3 and later milestones not passed.
 
 ## Mandatory missed-checkpoint instruction
 
@@ -90,7 +90,8 @@ Full alternatives retained; corrected and joint identities preserved. Source dat
 Use nested temporal validation/training-only preprocessing and matched cases/reference or explicitly documented fixed scoring; never compare subset challenger loss with whole99-case average. Predeclare one hypothesis and required control/benchmark, gain and precision goals; primary paired competition-level log loss, tie-aware favorites, Brier/calibration and limited uncertainty/dependence checks. Report all fixed challengers/failures, no rescue tuning. Preserve frozen forecasts and outcomes separately. Model execution is authorized once gates pass; adoption/deployment is not automatic.
 
 ## Fresh-session recovery verification — current state
-Last updated: 2026-12-28T02:02:00-05:00 (checkpoint text time; not runtime guarantee).
+Verified again 2026-12-29: independently retrieved all four listed input bytes and matched hashes. PROJECT_PLAN.md reconstructed and saved in commit8b253d75a81a67b0317c26b5b0ca03fb86f7f3c9, not original recovery. Git shell access failed certificate validation; GitHub connector is working and is the scoped process correction for remote saves/readback. No TLS verification bypass used.
+
 Remote master at session start: 25acfe81205fe10c18a35f0e00db3277abc4e389. Read AGENTS.md, README and this memory remotely; PROJECT_PLAN.md absent (404). No original Reports27–34 recovered.
 New method tested: official numeric DocumentCenter URLs without stale descriptive slug work; stale JCJ slug returned404. Downloaded all three originals and Somerville bytes independently in memory without former scratch:
 | Source | Working URL | Bytes | SHA256 |
@@ -102,4 +103,4 @@ New method tested: official numeric DocumentCenter URLs without stale descriptiv
 All four hashes match December21 recorded manifest values; originals newly retrieved, historical manifest files still missing. Bytes were not remotely archived; reproducibility depends on official endpoints. This is an explicit source inventory reconstruction.
 New actual PDF reads: DiNisco17, JCJ24, LPA23 via pdftotext stdin/stdout.
 New provisional personal links: Cooper resume names Brightwood-Lincoln as current assignment and Hurld Wyman as relevant experience; exact past-project role for Hurld Wyman unspecified. Brightwood narrative says awaits completion, so its2021 date alone is not actual completion evidence. Caritano explicitly current Senior PM for Manchester Memorial (Construction); resume also says successfully worked to complete it, an internal wording conflict to retain rather than override explicit current stage. Caruso explicitly team member on Briggs and Lincoln Street, NOT established PM for those projects; PM for South High, currently closeout. These are document claims, not independent performance verification.
-Next: reconstruct living plan from preserved approved snapshot; restore source/codebook inventory and 15-row second-pass table with provenance; visually verify ambiguous columns. Jan3 pilot not passed. Dec29 checkpoint partially satisfied: remote memory read in a fresh run and four exact input byte hashes recovered; separate current plan and durable raw-byte preservation still outstanding. No deadline missed as of Dec28. Agent owns correction, due Dec29: save current plan, exact source inventory and recoverable inputs, then read back from a fresh session. No model fitted or reference change.
+Next: finish15-row second-pass pilot and visual ambiguity verification by Jan3, preserve exact stage/role/person/provenance distinctions. Recovery plan now saved; raw PDFs still depend on official endpoints. Dec29 minimum checkpoint passes with explicit raw-byte archival limitation. Agent owns next deliverable. Expected this session: recover current plan and prove fresh input access; actual: those completed. No source interpretation added this run. Active work was brief, not90 minutes; no observed forced runtime cutoff explains repeated short sessions. Process correction: next run prioritize complete15-row extraction before checkpoint prose, then visual checks; measurable output15 records or exact unresolved cells, no repeat access-only deliverable. No model fitted or reference change.
